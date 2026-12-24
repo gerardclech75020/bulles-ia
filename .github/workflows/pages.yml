@@ -1,0 +1,45 @@
+name: Publier et analyser
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 * * 1' # chaque lundi matin
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Contrôler les sites
+        if: github.event_name != 'push'
+        run: |
+          node tools/analyse.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/health.json
+          git diff --cached --quiet || (git commit -m "Analyse des sites" && git push)
+      - name: Préparer les fichiers
+        run: |
+          mkdir _site
+          cp -r index.html style.css app.js i18n.js config.js sw.js manifest.webmanifest data icons _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
