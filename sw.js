@@ -1,8 +1,8 @@
 // Réseau d'abord, copie hors ligne en secours : le contenu n'est jamais figé.
-const CACHE = 'bulles-v1';
+const CACHE = 'bulles-v2';
 const FILES = ['./', 'style.css', 'app.js', 'i18n.js', 'config.js', 'manifest.webmanifest', 'data/categories.json', 'data/platforms.json', 'data/health.json', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
 
-self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('bulles-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 
 self.addEventListener('fetch', e => {
@@ -13,7 +13,8 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
-      const r = await fetch(e.request);
+      // GitHub Pages autorise 10 minutes de copie locale : no-cache fait vérifier chaque fichier auprès du serveur.
+      const r = await (e.request.mode === 'navigate' ? fetch(e.request) : fetch(e.request, { cache: 'no-cache' }));
       if (r.ok) e.waitUntil(cache.put(key, r.clone()));
       return r;
     } catch (err) {

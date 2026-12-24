@@ -40,7 +40,7 @@ const canMcp = p => p.mcp === 'yes' || p.mcp === 'partial';
 async function load(freshCopy = false) {
   const q = freshCopy ? `?fresh=${Date.now()}` : '';
   const get = async (u, optional) => {
-    const r = await fetch(u + q, { cache: freshCopy ? 'no-store' : 'default' });
+    const r = await fetch(u + q, { cache: freshCopy ? 'no-store' : 'no-cache' });
     if (!r.ok) { if (optional) return null; throw new Error(`${u}: ${r.status}`); }
     return r.json();
   };
