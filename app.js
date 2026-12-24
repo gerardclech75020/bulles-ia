@@ -333,7 +333,19 @@ function openSuggest(cat = '', name = '') {
     if (dup) { msg.replaceChildren(h('p', { class: 'warn' }, t('sDup') + ' ', h('button', { type: 'button', class: 'link', onclick: () => { dlg.close(); open(dup.id); } }, dup.name))); return false; }
     return true;
   }
-  const send = cfg.githubRepo && h('button', { type: 'button', class: 'btn strong', onclick() {
+  const byMail = cfg.formulaire && h('button', { type: 'button', class: 'btn strong', async onclick() {
+    if (!ready()) return;
+    byMail.disabled = true;
+    msg.replaceChildren(h('p', {}, t('sSending')));
+    const r = await fetch(cfg.formulaire, {
+      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ _subject: `${t('title')} : ${inName.value.trim()}`, message: text() }),
+    }).catch(() => null);
+    msg.replaceChildren(h('p', r?.ok ? {} : { class: 'warn' }, t(r?.ok ? 'sSent' : 'sFail')));
+    if (r?.ok) inName.value = inUrl.value = inWhy.value = '';
+    byMail.disabled = false;
+  } }, t('sMail'));
+  const send = byMail || cfg.githubRepo && h('button', { type: 'button', class: 'btn strong', onclick() {
     if (!ready()) return;
     window.open(`https://github.com/${cfg.githubRepo}/issues/new?` + new URLSearchParams({ title: `${t('sIssue')} : ${inName.value.trim()}`, body: text() }), '_blank', 'noopener');
     msg.replaceChildren(h('p', {}, t('sOpened')));
@@ -343,7 +355,7 @@ function openSuggest(cat = '', name = '') {
     try { await navigator.clipboard.writeText(text()); msg.replaceChildren(h('p', {}, t('sCopied'))); } catch { msg.replaceChildren(h('pre', {}, text())); }
   } }, t('sCopy'));
   dlg.replaceChildren(h('div', { class: 'dhead' }, h('h2', { id: 'sTitle' }, t('suggest')), h('button', { type: 'button', class: 'x', 'aria-label': t('close'), onclick: () => dlg.close() }, '✕')),
-    h('div', { class: 'dbody' }, h('p', {}, t('sIntro')), field(t('sName'), inName), field(t('address'), inUrl), field(t('sCat'), inCat), field(t('sWhy'), inWhy), send && h('p', { class: 'by' }, t('sGithub')), msg),
+    h('div', { class: 'dbody' }, h('p', {}, t('sIntro')), field(t('sName'), inName), field(t('address'), inUrl), field(t('sCat'), inCat), field(t('sWhy'), inWhy), send && h('p', { class: 'by' }, t(byMail ? 'sMailNote' : 'sGithub')), msg),
     h('div', { class: 'dfoot' }, copy, send || ''));
   dlg.showModal();
 }

@@ -36,7 +36,8 @@ export const T = {
       "Les sites de compagnons à caractère sexuel ne sont pas répertoriés.",
     ],
     suggest: 'Proposer une plateforme', sIntro: "Une plateforme d'IA manque ? Décrivez-la, elle sera vérifiée avant d'être ajoutée.", sName: 'Nom', sCat: 'Catégorie', sCatNone: 'Je ne sais pas', sWhy: 'À quoi sert-elle ?',
-    sMissing: 'Indiquez au moins un nom et une adresse valide.', sDup: 'Cette plateforme est déjà répertoriée :', sSend: 'Envoyer sur GitHub', sGithub: "L'envoi ouvre GitHub dans un nouvel onglet et demande un compte. La proposition y sera publique.", sOpened: 'Terminez l\'envoi dans l\'onglet GitHub.',
+    sMissing: 'Indiquez au moins un nom et une adresse valide.', sDup: 'Cette plateforme est déjà répertoriée :', sMail: 'Envoyer', sSending: 'Envoi en cours…', sSent: 'Proposition envoyée. Merci !', sFail: "L'envoi a échoué. Réessayez plus tard, ou copiez la proposition pour ne pas la perdre.", sMailNote: "La proposition est transmise par e-mail au responsable du site, via le service Formspree. N'y mettez pas d'informations personnelles.",
+    sSend: 'Envoyer sur GitHub', sGithub: "L'envoi ouvre GitHub dans un nouvel onglet et demande un compte. La proposition y sera publique.", sOpened: 'Terminez l\'envoi dans l\'onglet GitHub.',
     sCopy: 'Copier la proposition', sCopied: 'Proposition copiée. Vous pouvez la coller dans un message.', sIssue: 'Nouvelle plateforme',
   },
   en: {
@@ -76,7 +77,8 @@ export const T = {
       'Sexual companion sites are not listed.',
     ],
     suggest: 'Suggest a platform', sIntro: 'Is an AI platform missing? Describe it and it will be checked before being added.', sName: 'Name', sCat: 'Category', sCatNone: 'Not sure', sWhy: 'What is it for?',
-    sMissing: 'Enter at least a name and a valid address.', sDup: 'This platform is already listed:', sSend: 'Send on GitHub', sGithub: 'Sending opens GitHub in a new tab and needs an account. The suggestion will be public there.', sOpened: 'Finish sending in the GitHub tab.',
+    sMissing: 'Enter at least a name and a valid address.', sDup: 'This platform is already listed:', sMail: 'Send', sSending: 'Sending…', sSent: 'Suggestion sent. Thank you!', sFail: 'Sending failed. Try again later, or copy the suggestion so you do not lose it.', sMailNote: 'The suggestion is emailed to the site owner through the Formspree service. Do not include personal information.',
+    sSend: 'Send on GitHub', sGithub: 'Sending opens GitHub in a new tab and needs an account. The suggestion will be public there.', sOpened: 'Finish sending in the GitHub tab.',
     sCopy: 'Copy the suggestion', sCopied: 'Suggestion copied. You can paste it into a message.', sIssue: 'New platform',
   },
 };
