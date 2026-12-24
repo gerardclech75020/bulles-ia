@@ -1,0 +1,1173 @@
+{
+ "checked": "2026-12-24",
+ "items": {
+  "chatgpt": {
+   "state": "ok",
+   "title": "ChatGPT: Chat, Work, Create & Code with AI"
+  },
+  "claude": {
+   "state": "unsure",
+   "title": ""
+  },
+  "gemini": {
+   "state": "ok",
+   "title": "‎Google Gemini"
+  },
+  "copilot": {
+   "state": "ok",
+   "title": "Microsoft Copilot | Sign in"
+  },
+  "grok": {
+   "state": "ok",
+   "title": "Grok"
+  },
+  "mistral": {
+   "state": "unsure",
+   "title": ""
+  },
+  "deepseek": {
+   "state": "unsure",
+   "title": ""
+  },
+  "meta-ai": {
+   "state": "unsure",
+   "title": ""
+  },
+  "perplexity": {
+   "state": "ok",
+   "title": "Perplexity"
+  },
+  "poe": {
+   "state": "unsure",
+   "title": ""
+  },
+  "qwen": {
+   "state": "ok",
+   "title": ""
+  },
+  "kimi": {
+   "state": "ok",
+   "title": "Kimi AI with K3.2 Flash | Cost-Efficient AI for Everyday Use"
+  },
+  "zai": {
+   "state": "ok",
+   "title": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash"
+  },
+  "doubao": {
+   "state": "ok",
+   "title": "豆包 - 字节跳动旗下 AI 智能助手"
+  },
+  "dola": {
+   "state": "ok",
+   "title": "Dola AI - Your everyday AI assistant"
+  },
+  "ernie": {
+   "state": "ok",
+   "title": "百度文心助手 - 办公学习一站解决"
+  },
+  "minimax": {
+   "state": "ok",
+   "title": "MiniMax Code: Minimize Effort, Maximize Intelligence"
+  },
+  "duckai": {
+   "state": "ok",
+   "title": "Duck.ai by DuckDuckGo. Private AI chat. Free."
+  },
+  "venice": {
+   "state": "ok",
+   "title": "Venice | Private AI for Unlimited Creative Freedom"
+  },
+  "lumo": {
+   "state": "ok",
+   "title": "Lumo: Privacy-first AI assistant where chats stay confidential"
+  },
+  "huggingchat": {
+   "state": "ok",
+   "title": "HuggingChat - Chat with AI models"
+  },
+  "alexa": {
+   "state": "ok",
+   "title": "Alexa"
+  },
+  "monica": {
+   "state": "ok",
+   "title": "Monica - All-in-One AI Assistant for Chat, Writing & Research"
+  },
+  "sider": {
+   "state": "unsure",
+   "title": ""
+  },
+  "arena": {
+   "state": "unsure",
+   "title": ""
+  },
+  "notebook": {
+   "state": "ok",
+   "title": "Gemini Notebook"
+  },
+  "elicit": {
+   "state": "ok",
+   "title": "Elicit — AI for research & strategy"
+  },
+  "consensus": {
+   "state": "ok",
+   "title": "Consensus: AI for Research"
+  },
+  "scite": {
+   "state": "ok",
+   "title": "AI for Research | Scite"
+  },
+  "scispace": {
+   "state": "unsure",
+   "title": ""
+  },
+  "researchrabbit": {
+   "state": "ok",
+   "title": "ResearchRabbit: AI Tool for Smarter, Faster Literature Reviews"
+  },
+  "connected": {
+   "state": "ok",
+   "title": "Connected Papers | Find and explore academic papers"
+  },
+  "semantic": {
+   "state": "ok",
+   "title": "Semantic Scholar | AI-Powered Research Tool"
+  },
+  "storm": {
+   "state": "ok",
+   "title": ""
+  },
+  "kagi": {
+   "state": "ok",
+   "title": "Kagi Search - Better search results. No ads."
+  },
+  "chatpdf": {
+   "state": "ok",
+   "title": "ChatPDF AI | Chat with any PDF | Free"
+  },
+  "humata": {
+   "state": "ok",
+   "title": "Humata: AI meets your knowledge base"
+  },
+  "midjourney": {
+   "state": "unsure",
+   "title": ""
+  },
+  "firefly": {
+   "state": "ok",
+   "title": "Adobe Firefly: Your all-in-one AI creative studio"
+  },
+  "ideogram": {
+   "state": "ok",
+   "title": "Ideogram | AI image generator, editing apps and video models"
+  },
+  "leonardo": {
+   "state": "unsure",
+   "title": ""
+  },
+  "recraft": {
+   "state": "ok",
+   "title": "Recraft | AI for designers, creatives, sellers, and teams"
+  },
+  "krea": {
+   "state": "ok",
+   "title": "Krea | Free AI video and image studio for Pros"
+  },
+  "flux": {
+   "state": "ok",
+   "title": "Black Forest Labs: Unified intelligence for the creative and physical world"
+  },
+  "stability": {
+   "state": "ok",
+   "title": "Stability AI"
+  },
+  "magnific": {
+   "state": "ok",
+   "title": "Magnific AI (by Freepik) | The AI Creative Platform"
+  },
+  "canva": {
+   "state": "unsure",
+   "title": ""
+  },
+  "adobeexpress": {
+   "state": "ok",
+   "title": "Free Design, Photo, and Video Tool – The quick and easy app to create on-brand content | Adobe Express"
+  },
+  "msdesigner": {
+   "state": "ok",
+   "title": "Microsoft Designer - Stunning designs in a flash"
+  },
+  "playground": {
+   "state": "ok",
+   "title": "Free AI Design Tool: Logos, T-Shirts, Social Media - Playground"
+  },
+  "seaart": {
+   "state": "ok",
+   "title": "AI Creativity Community for Art, Video, Chat & Tools | SeaArt AI"
+  },
+  "civitai": {
+   "state": "unsure",
+   "title": ""
+  },
+  "nightcafe": {
+   "state": "ok",
+   "title": "AI Art: Free AI Art Generator & Community"
+  },
+  "starryai": {
+   "state": "ok",
+   "title": "Free AI Image Generator - Create Images & Video | starryai"
+  },
+  "craiyon": {
+   "state": "unsure",
+   "title": ""
+  },
+  "dreamina": {
+   "state": "ok",
+   "title": "Dreamina: AI-Native Creative Platform for Video & Image"
+  },
+  "comfyui": {
+   "state": "ok",
+   "title": "Comfy - Professional Control of Visual AI"
+  },
+  "photoroom": {
+   "state": "ok",
+   "title": "The Full AI Visual Editor for E‑commerce | Photoroom"
+  },
+  "pixelcut": {
+   "state": "ok",
+   "title": "Pixelcut | Free AI Photo Editor"
+  },
+  "picsart": {
+   "state": "unsure",
+   "title": ""
+  },
+  "clipdrop": {
+   "state": "ok",
+   "title": "Create stunning visuals in seconds with AI."
+  },
+  "remini": {
+   "state": "ok",
+   "title": "Remini Web | Photo Enhancer"
+  },
+  "topaz": {
+   "state": "ok",
+   "title": "Professional photo & video enhancement powered by AI | Topaz Labs"
+  },
+  "letsenhance": {
+   "state": "ok",
+   "title": "Let's Enhance: AI Image App to Upscale, Sharpen & Improve Quality Online | Try Free"
+  },
+  "photoai": {
+   "state": "ok",
+   "title": "Photo AI: AI photos and videos of you, every top model in one place"
+  },
+  "aragon": {
+   "state": "ok",
+   "title": "The Leading AI Headshot Generator | Aragon.ai"
+  },
+  "runway": {
+   "state": "ok",
+   "title": "The generative media platform trusted by the world’s top brands, agencies and studios"
+  },
+  "kling": {
+   "state": "ok",
+   "title": "Kling AI: Next-Gen AI Video & Image Generator"
+  },
+  "flow": {
+   "state": "ok",
+   "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools"
+  },
+  "luma": {
+   "state": "ok",
+   "title": "Luma | AI Agents for Creative Work"
+  },
+  "pika": {
+   "state": "ok",
+   "title": "Pika: AI Creative Tools for Video, Image & Audio"
+  },
+  "hailuo": {
+   "state": "ok",
+   "title": "Hailuo AI: MiniMax H3 LIVE NOW. Top-Tier Quality, Versatile References"
+  },
+  "pixverse": {
+   "state": "ok",
+   "title": "The Generative Core for AI Video & Interactive Worlds | PixVerse AI"
+  },
+  "vidu": {
+   "state": "ok",
+   "title": "AI Video Generator for Text, Image & Reference Videos | Vidu AI"
+  },
+  "higgsfield": {
+   "state": "ok",
+   "title": "Higgsfield AI — AI-native creative suite"
+  },
+  "pollo": {
+   "state": "unsure",
+   "title": ""
+  },
+  "ltx": {
+   "state": "ok",
+   "title": "The Creative Studio for AI Video Production | LTX Studio"
+  },
+  "viggle": {
+   "state": "ok",
+   "title": "Viggle | Star in Iconic Moments. Get Attention."
+  },
+  "kaiber": {
+   "state": "ok",
+   "title": "Kaiber"
+  },
+  "capcut": {
+   "state": "ok",
+   "title": "CapCut AI Video Editor: Smart Online Video Editing with Advanced AI Tools"
+  },
+  "veed": {
+   "state": "ok",
+   "title": "VEED – AI Video Creation Platform | Idea to Video Workflow"
+  },
+  "descript": {
+   "state": "ok",
+   "title": "Descript: AI Video & Audio Text-based Editor — Try Free"
+  },
+  "filmora": {
+   "state": "ok",
+   "title": "Filmora Video Editor | Professional AI Video Editing Software"
+  },
+  "clipchamp": {
+   "state": "ok",
+   "title": "Online video editor by Microsoft Clipchamp"
+  },
+  "invideo": {
+   "state": "ok",
+   "title": "invideo Editor - Create videos without limits"
+  },
+  "pictory": {
+   "state": "ok",
+   "title": "Pictory: Your AI Video Agent and AI Video Generator"
+  },
+  "fliki": {
+   "state": "ok",
+   "title": "Fliki - Turn Any Idea Into Video With 2,000+ AI Voices"
+  },
+  "lumen5": {
+   "state": "ok",
+   "title": "Lumen5: AI Video Maker for Business and Enterprise Teams"
+  },
+  "opus": {
+   "state": "ok",
+   "title": "OpusClip: #1 AI video clipping and editing tool"
+  },
+  "captions": {
+   "state": "ok",
+   "title": "Captions: your personal agent for creative work"
+  },
+  "heygen": {
+   "state": "ok",
+   "title": "HeyGen: Create AI Videos with Your Personal Avatar"
+  },
+  "synthesia": {
+   "state": "ok",
+   "title": "Synthesia: #1 AI Video Platform for Business"
+  },
+  "did": {
+   "state": "ok",
+   "title": "D-ID | The #1 Choice for AI Generated Video Creation Platform"
+  },
+  "colossyan": {
+   "state": "ok",
+   "title": "Colossyan: AI Agents for Training Videos and Courses"
+  },
+  "akool": {
+   "state": "ok",
+   "title": "Premium AI Video Suite | Akool"
+  },
+  "vyond": {
+   "state": "ok",
+   "title": "Vyond AI Video Creation Platform for Business | Vyond"
+  },
+  "krikey": {
+   "state": "ok",
+   "title": "Krikey AI - AI Animation App"
+  },
+  "rask": {
+   "state": "ok",
+   "title": "AI Video Dubbing & Localization You Control | Rask AI"
+  },
+  "suno": {
+   "state": "ok",
+   "title": "Suno | AI Music Generator"
+  },
+  "udio": {
+   "state": "ok",
+   "title": "Udio | AI Music Generator - Official Website"
+  },
+  "flowmusic": {
+   "state": "ok",
+   "title": "Google Flow Music: AI Music Generator & Song Maker"
+  },
+  "stableaudio": {
+   "state": "ok",
+   "title": "Stable Audio"
+  },
+  "aiva": {
+   "state": "ok",
+   "title": "AIVA, the AI Music Generation Assistant"
+  },
+  "soundraw": {
+   "state": "ok",
+   "title": "SOUNDRAW | AI Music Generator – Royalty Free Beats"
+  },
+  "mubert": {
+   "state": "ok",
+   "title": "AI Music Generator: Royalty-Free Music | Mubert"
+  },
+  "beatoven": {
+   "state": "ok",
+   "title": "Beatoven.ai: Royalty Free AI Music Generator"
+  },
+  "boomy": {
+   "state": "ok",
+   "title": "Boomy - Make Generative Music with Artificial Intelligence"
+  },
+  "moises": {
+   "state": "ok",
+   "title": "Moises App: The Musician's App | Vocal Remover & much more"
+  },
+  "lalal": {
+   "state": "ok",
+   "title": "AI Vocal Remover & Instrumental Isolator | LALAL.AI"
+  },
+  "kits": {
+   "state": "ok",
+   "title": "Kits AI - Studio-quality AI music tools"
+  },
+  "jammable": {
+   "state": "ok",
+   "title": "Jammable | Create AI Covers with your Favorite Voices!"
+  },
+  "elevenlabs": {
+   "state": "ok",
+   "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs"
+  },
+  "murf": {
+   "state": "ok",
+   "title": "Text to Speech & Speech to Text APIs for Voice Agents | Murf AI"
+  },
+  "speechify": {
+   "state": "ok",
+   "title": "Speechify Text to Speech: Listen to PDFs, Books & Web Pages | Speechify"
+  },
+  "wellsaid": {
+   "state": "ok",
+   "title": "Voiceover Production Platform for Teams | WellSaid"
+  },
+  "resemble": {
+   "state": "ok",
+   "title": "Multimodal Deepfake Detection and Watermarking for Enterprise | Resemble AI"
+  },
+  "fishaudio": {
+   "state": "ok",
+   "title": "Best AI Text To Speech & Free Voice Cloning | Fish Audio"
+  },
+  "cartesia": {
+   "state": "ok",
+   "title": "Real-time AI models and voice agents | Cartesia"
+  },
+  "async": {
+   "state": "ok",
+   "title": "Async | Make videos like you have a team"
+  },
+  "adobepodcast": {
+   "state": "ok",
+   "title": "Adobe Podcast | AI audio recording and editing, all on the web"
+  },
+  "krisp": {
+   "state": "ok",
+   "title": "Krisp: Real-Time Voice AI for Teams, Call Centers & Developers"
+  },
+  "voicemod": {
+   "state": "ok",
+   "title": "Free Real Time Voice Changer for PC & Mac | Voicemod"
+  },
+  "wispr": {
+   "state": "ok",
+   "title": "Wispr Flow | Voice to Text Dictation & AI Notetaker"
+  },
+  "superwhisper": {
+   "state": "ok",
+   "title": "Superwhisper — AI Voice to Text for macOS, Windows, iOS & Android"
+  },
+  "lovable": {
+   "state": "unsure",
+   "title": ""
+  },
+  "bolt": {
+   "state": "ok",
+   "title": "Bolt AI builder: Websites, apps & prototypes"
+  },
+  "v0": {
+   "state": "ok",
+   "title": "v0 by Vercel - Build Full-Stack Web Apps with AI"
+  },
+  "replit": {
+   "state": "ok",
+   "title": "Transform your business and become a Self-Driving Company | Replit"
+  },
+  "base44": {
+   "state": "ok",
+   "title": "Turn an Idea Into a Working App or Website with AI | Base44"
+  },
+  "emergent": {
+   "state": "ok",
+   "title": "Emergent | Vibe Code Web & Mobile Apps in Minutes with AI"
+  },
+  "rork": {
+   "state": "ok",
+   "title": "Rork: AI App Builder & App Maker for iOS, Android & Web"
+  },
+  "hostinger": {
+   "state": "ok",
+   "title": "Hostinger AI Builder: Build websites, apps, and games with AI"
+  },
+  "aistudio": {
+   "state": "ok",
+   "title": "Google AI Studio | Build with the Gemini API"
+  },
+  "dyad": {
+   "state": "ok",
+   "title": "Dyad – Free, Local, Open-Source AI App Builder"
+  },
+  "grokbuild": {
+   "state": "ok",
+   "title": "Grok Build: Autonomous AI coding agents | Grok"
+  },
+  "claudecode": {
+   "state": "ok",
+   "title": "Claude Code by Anthropic | AI coding agent and assistant"
+  },
+  "codex": {
+   "state": "ok",
+   "title": "Codex | AI Coding Partner from OpenAI | OpenAI"
+  },
+  "ghcopilot": {
+   "state": "ok",
+   "title": "GitHub Copilot · Your AI coding agent · GitHub · GitHub"
+  },
+  "devin": {
+   "state": "ok",
+   "title": "Devin: the autonomous software engineer"
+  },
+  "antigravity": {
+   "state": "ok",
+   "title": "Google Antigravity — AI Agent Platform for Coding & Work"
+  },
+  "kiro": {
+   "state": "ok",
+   "title": "Kiro: Ship quality software"
+  },
+  "trae": {
+   "state": "ok",
+   "title": "TRAE - Collaborate with Intelligence"
+  },
+  "jetbrains": {
+   "state": "ok",
+   "title": "JetBrains Air: One system for building software with agents"
+  },
+  "zed": {
+   "state": "ok",
+   "title": "Zed — Your last next editor"
+  },
+  "cline": {
+   "state": "ok",
+   "title": "Cline is joining Replit"
+  },
+  "kilo": {
+   "state": "ok",
+   "title": "Kilo – Open Source AI Coding Agent in IDE, CLI and Cloud"
+  },
+  "opencode": {
+   "state": "ok",
+   "title": "OpenCode | The open source coding agent for any model"
+  },
+  "aider": {
+   "state": "ok",
+   "title": "Aider - AI Pair Programming in Your Terminal"
+  },
+  "warp": {
+   "state": "ok",
+   "title": "Warp — Open Infrastructure for Cloud Software Factories"
+  },
+  "amp": {
+   "state": "ok",
+   "title": "Amp: Coding agent and dev environment built for the frontier"
+  },
+  "factory": {
+   "state": "ok",
+   "title": "Factory | Agent-Native Software Development"
+  },
+  "qodo": {
+   "state": "ok",
+   "title": "AI Code Review – Qodo: Deploy with confidence"
+  },
+  "bubble": {
+   "state": "ok",
+   "title": "Bubble: Build web & mobile apps with the only no-code AI app builder"
+  },
+  "flutterflow": {
+   "state": "ok",
+   "title": "Build an app by describing it · FlutterFlow"
+  },
+  "softr": {
+   "state": "ok",
+   "title": "Softr | Build Secure Business Apps with AI"
+  },
+  "glide": {
+   "state": "ok",
+   "title": "AI app builder for internal business apps | Glide"
+  },
+  "framer": {
+   "state": "ok",
+   "title": "Framer: Free website builder and AI design agent"
+  },
+  "webflow": {
+   "state": "ok",
+   "title": "Webflow: The agentic web platform for modern businesses"
+  },
+  "goodbarber": {
+   "state": "ok",
+   "title": "No-Code Mobile App Builder: Published, Not Just Generated | GoodBarber"
+  },
+  "wix": {
+   "state": "ok",
+   "title": "Wix.com - The platform trusted by millions of businesses"
+  },
+  "durable": {
+   "state": "ok",
+   "title": "Durable – AI Business Builder | Launch in minutes"
+  },
+  "10web": {
+   "state": "ok",
+   "title": "Turn What You Have Into a Website, Store or App | 10Web"
+  },
+  "airtable": {
+   "state": "ok",
+   "title": "Airtable: Build Enterprise-ready AI Workflows, Apps & Agents | Airtable"
+  },
+  "manus": {
+   "state": "ok",
+   "title": "Manus: Hands On AI"
+  },
+  "genspark": {
+   "state": "unsure",
+   "title": ""
+  },
+  "n8n": {
+   "state": "ok",
+   "title": "AI Workflow Automation Platform - n8n"
+  },
+  "zapier": {
+   "state": "ok",
+   "title": "Zapier: Automate AI Workflows, Agents, and Apps"
+  },
+  "make": {
+   "state": "ok",
+   "title": "AI Workflow Automation Software & Tools | Make"
+  },
+  "activepieces": {
+   "state": "ok",
+   "title": "Activepieces: unify your team's AI"
+  },
+  "lindy": {
+   "state": "ok",
+   "title": "Lindy: Hire an AI Employee That Gets Work Done"
+  },
+  "gumloop": {
+   "state": "ok",
+   "title": "Gumloop: The enterprise AI agent platform"
+  },
+  "relevance": {
+   "state": "ok",
+   "title": "AI Factories for GTM & Revenue Teams | Relevance AI"
+  },
+  "dify": {
+   "state": "ok",
+   "title": "Dify - AI Agent Management Platform That Puts You in Control"
+  },
+  "langflow": {
+   "state": "ok",
+   "title": "Langflow | Low-code AI builder for agentic and RAG applications"
+  },
+  "crewai": {
+   "state": "ok",
+   "title": "CrewAI"
+  },
+  "autogpt": {
+   "state": "ok",
+   "title": "AutoGPT — Your team of AI Experts"
+  },
+  "stackai": {
+   "state": "ok",
+   "title": "AI Agents for the Enterprise | StackAI"
+  },
+  "openclaw": {
+   "state": "ok",
+   "title": "OpenClaw — Open-Source AI Assistant"
+  },
+  "goose": {
+   "state": "ok",
+   "title": "goose | Your open source AI agent"
+  },
+  "grammarly": {
+   "state": "ok",
+   "title": "Grammarly: Free AI Writing Assistance"
+  },
+  "quillbot": {
+   "state": "unsure",
+   "title": ""
+  },
+  "languagetool": {
+   "state": "ok",
+   "title": "Free AI Grammar Checker - LanguageTool"
+  },
+  "wordtune": {
+   "state": "ok",
+   "title": "Wordtune — Express yourself with confidence"
+  },
+  "jasper": {
+   "state": "ok",
+   "title": "Put AI agents to work for marketing | Jasper"
+  },
+  "copyai": {
+   "state": "ok",
+   "title": "Future proof your business with GTM AI"
+  },
+  "writesonic": {
+   "state": "ok",
+   "title": "Writesonic: AI Search Visibility Platform for GEO & AEO"
+  },
+  "anyword": {
+   "state": "ok",
+   "title": "AI Writing That Delivers"
+  },
+  "sudowrite": {
+   "state": "ok",
+   "title": "Sudowrite - Best AI Writing Partner for Fiction"
+  },
+  "novelai": {
+   "state": "ok",
+   "title": "NovelAI - AI Anime Image Generator & Storyteller"
+  },
+  "jenni": {
+   "state": "ok",
+   "title": "Jenni | AI Academic Writer & Research Tool for Students & Academics"
+  },
+  "writer": {
+   "state": "ok",
+   "title": "WRITER - Reach the frontier of enterprise growth"
+  },
+  "deepl": {
+   "state": "ok",
+   "title": "DeepL AI Platform: Translation, Voice & API"
+  },
+  "googletranslate": {
+   "state": "ok",
+   "title": "Google Translate"
+  },
+  "papago": {
+   "state": "ok",
+   "title": "Papago"
+  },
+  "gamma": {
+   "state": "unsure",
+   "title": ""
+  },
+  "beautiful": {
+   "state": "ok",
+   "title": "AI Presentation Software for Teams"
+  },
+  "pitch": {
+   "state": "ok",
+   "title": "The agentic presentation platform | Pitch"
+  },
+  "presentations": {
+   "state": "ok",
+   "title": "Presentations.AI | AI Presentation Maker for Business"
+  },
+  "plus": {
+   "state": "ok",
+   "title": "Plus AI presentation maker | Stop making slides the old way"
+  },
+  "slidesai": {
+   "state": "ok",
+   "title": "SlidesAI | Turn Text, Docs & Prompts into Presentations in Seconds"
+  },
+  "decktopus": {
+   "state": "ok",
+   "title": "Decktopus AI | AI Presentation Maker, Coach & Analytics"
+  },
+  "prezi": {
+   "state": "ok",
+   "title": "Prezi: the presentation platform built for what happens after you present"
+  },
+  "napkin": {
+   "state": "ok",
+   "title": "Napkin AI - Turn Text into AI Diagrams and Visuals"
+  },
+  "otter": {
+   "state": "ok",
+   "title": "Otter Meeting Agent - AI Notetaker, Transcription, Insights"
+  },
+  "fireflies": {
+   "state": "ok",
+   "title": "Fireflies.ai | AI Teammate for Meetings, Email & Slack"
+  },
+  "fathom": {
+   "state": "ok",
+   "title": "Fathom AI Notetaker - Never Take Notes Again"
+  },
+  "tldv": {
+   "state": "ok",
+   "title": "AI Note Taker & AI Meeting Assistant | tl;dv"
+  },
+  "granola": {
+   "state": "ok",
+   "title": "Granola: The AI notepad for back-to-back meetings"
+  },
+  "noota": {
+   "state": "ok",
+   "title": "Noota: Bot-Free AI Meeting Assistant, Hosted in Europe"
+  },
+  "turboscribe": {
+   "state": "unsure",
+   "title": ""
+  },
+  "notion": {
+   "state": "ok",
+   "title": "A shared brain for your team and agents | Notion"
+  },
+  "clickup": {
+   "state": "ok",
+   "title": "ClickUp™ | Maximize productivity • Software, AI, and humans converge"
+  },
+  "coda": {
+   "state": "ok",
+   "title": "Coda: Your all-in-one collaborative workspace."
+  },
+  "superhuman": {
+   "state": "ok",
+   "title": "Superhuman: Docs, Mail, and AI That Work Everywhere"
+  },
+  "taskade": {
+   "state": "ok",
+   "title": "AI App Builder, AI Agents & Workflow Automation | Taskade AI"
+  },
+  "motion": {
+   "state": "ok",
+   "title": "The AI Powered SuperApp for Work | Motion"
+  },
+  "reclaim": {
+   "state": "ok",
+   "title": "Reclaim – AI Calendar for Work & Life"
+  },
+  "raycast": {
+   "state": "ok",
+   "title": "Raycast - Your shortcut to everything"
+  },
+  "dia": {
+   "state": "ok",
+   "title": "Dia | The browser for better days at work."
+  },
+  "comet": {
+   "state": "ok",
+   "title": "Comet Browser: a Personal AI Assistant"
+  },
+  "figma": {
+   "state": "ok",
+   "title": "Figma: The collaborative canvas for design, code, and AI"
+  },
+  "stitch": {
+   "state": "ok",
+   "title": "Stitch - Design with AI"
+  },
+  "uizard": {
+   "state": "ok",
+   "title": "UI Design Made Easy, Powered By AI | Uizard"
+  },
+  "visily": {
+   "state": "ok",
+   "title": "Visily"
+  },
+  "relume": {
+   "state": "ok",
+   "title": "AI Website Builder for Small Business | Relume"
+  },
+  "looka": {
+   "state": "unsure",
+   "title": ""
+  },
+  "khroma": {
+   "state": "ok",
+   "title": "Khroma – AI Color Palette Generator for Designers"
+  },
+  "miro": {
+   "state": "ok",
+   "title": "AI Innovation Workspace | Miro"
+  },
+  "interiorai": {
+   "state": "ok",
+   "title": "Interior AI | AI Interior Design + Virtual Staging AI App"
+  },
+  "vizcom": {
+   "state": "ok",
+   "title": "Vizcom | Turn Sketches into Full-Fidelity 3D Renders, Instantly"
+  },
+  "meshy": {
+   "state": "unsure",
+   "title": ""
+  },
+  "tripo": {
+   "state": "unsure",
+   "title": ""
+  },
+  "hyper3d": {
+   "state": "ok",
+   "title": "Hyper3D Rodin - Best AI 3D Model Generator"
+  },
+  "sloyd": {
+   "state": "ok",
+   "title": "Unlimited AI 3D Model Generator: Text and Image to 3D | Sloyd"
+  },
+  "kaedim": {
+   "state": "ok",
+   "title": "Kaedim | AI-Powered 3D Asset Production For Studios & Brands"
+  },
+  "spline": {
+   "state": "ok",
+   "title": "Spline - Free 3D Design Tool in Your Browser"
+  },
+  "scenario": {
+   "state": "unsure",
+   "title": ""
+  },
+  "rosebud": {
+   "state": "ok",
+   "title": "Rosebud AI | Create Games with AI"
+  },
+  "khanmigo": {
+   "state": "ok",
+   "title": "Meet Khanmigo: Khan Academy's AI-powered teaching assistant & tutor"
+  },
+  "photomath": {
+   "state": "ok",
+   "title": "Photomath - The Ultimate Math Help App | Math Explained"
+  },
+  "gauth": {
+   "state": "ok",
+   "title": "Gauth - Step-by-Step AI Homework Helper for All School Subjects"
+  },
+  "duolingo": {
+   "state": "ok",
+   "title": "Duolingo"
+  },
+  "quizlet": {
+   "state": "unsure",
+   "title": ""
+  },
+  "brainly": {
+   "state": "unsure",
+   "title": ""
+  },
+  "magicschool": {
+   "state": "unsure",
+   "title": ""
+  },
+  "diffit": {
+   "state": "ok",
+   "title": "Diffit for Teachers"
+  },
+  "curipod": {
+   "state": "ok",
+   "title": "Curipod - Writing Practice Students Love"
+  },
+  "turbolearn": {
+   "state": "ok",
+   "title": "Turbolearn - Fastest Way to Learn"
+  },
+  "studyfetch": {
+   "state": "ok",
+   "title": "StudyFetch | The Top AI Learning Platform"
+  },
+  "mindgrasp": {
+   "state": "ok",
+   "title": "Mindgrasp | The #1 AI Study Tool for Students"
+  },
+  "julius": {
+   "state": "unsure",
+   "title": ""
+  },
+  "hex": {
+   "state": "ok",
+   "title": "Hex: The Analytics platform for humans and agents"
+  },
+  "quadratic": {
+   "state": "ok",
+   "title": "Quadratic: Agents for knowledge work in spreadsheets, docs, and slides"
+  },
+  "polymer": {
+   "state": "ok",
+   "title": "AI-Driven Embedded Analytics to Supercharge Your Product"
+  },
+  "surfer": {
+   "state": "ok",
+   "title": "Surfer - AI Visibility Platform to Get Cited in AI Search"
+  },
+  "typeface": {
+   "state": "ok",
+   "title": "Typeface | Enterprise Marketing AI Platform for Agentic Workflows"
+  },
+  "creatify": {
+   "state": "ok",
+   "title": "AI Ads That Win | Creatify Max, the AI Ad Agent"
+  },
+  "adcreative": {
+   "state": "ok",
+   "title": "AI Ad Creative Generator for High-Converting Ads | AdCreative.ai"
+  },
+  "predis": {
+   "state": "ok",
+   "title": "Free AI Ad Generator - Create High-Converting Ads & Videos in Seconds"
+  },
+  "fin": {
+   "state": "ok",
+   "title": "Fin. The highest performing Customer Agent"
+  },
+  "tidio": {
+   "state": "ok",
+   "title": "AI Customer Service That Turns Chats Into Revenue | Tidio"
+  },
+  "crisp": {
+   "state": "ok",
+   "title": "The AI Customer Support Platform for Every Business - Crisp"
+  },
+  "chatbase": {
+   "state": "ok",
+   "title": "Customer-facing AI Agent for Support and Sales | Chatbase"
+  },
+  "botpress": {
+   "state": "ok",
+   "title": "AI Agent Platform for Customer Support | Botpress"
+  },
+  "voiceflow": {
+   "state": "ok",
+   "title": "Voiceflow | Enterprise Conversational AI Platform & Voice AI"
+  },
+  "ollama": {
+   "state": "ok",
+   "title": "Ollama · Ready for work"
+  },
+  "lmstudio": {
+   "state": "ok",
+   "title": "LM Studio Bionic - Agent for Work and Code"
+  },
+  "jan": {
+   "state": "ok",
+   "title": "Jan - Open-Source ChatGPT Replacement"
+  },
+  "librechat": {
+   "state": "ok",
+   "title": "LibreChat - The Open-Source AI Platform"
+  },
+  "anythingllm": {
+   "state": "ok",
+   "title": "AnythingLLM — On-device AI for productivity | Local & Private"
+  },
+  "cherry": {
+   "state": "ok",
+   "title": "Cherry Studio 官方网站 - 开源桌面 AI 工作台"
+  },
+  "msty": {
+   "state": "ok",
+   "title": "Msty — Privacy-first AI tools for teams and individuals"
+  },
+  "character": {
+   "state": "unsure",
+   "title": ""
+  },
+  "replika": {
+   "state": "ok",
+   "title": "Replika AI: Your AI Companion & Friend Who Cares"
+  },
+  "harvey": {
+   "state": "ok",
+   "title": "Harvey | AI for legal and professional services"
+  },
+  "spellbook": {
+   "state": "ok",
+   "title": "AI Contract Review & Management | Spellbook"
+  },
+  "doctrine": {
+   "state": "ok",
+   "title": "Doctrine : l'IA juridique des meilleurs avocats et juristes du marché"
+  },
+  "openevidence": {
+   "state": "unsure",
+   "title": ""
+  },
+  "nabla": {
+   "state": "ok",
+   "title": "Nabla | Clinical AI for Health Systems"
+  },
+  "suki": {
+   "state": "ok",
+   "title": "Suki: Ambient Clinical Intelligence | AI for Medical Documentation"
+  },
+  "gptzero": {
+   "state": "ok",
+   "title": "AI Detector - Free AI Checker for ChatGPT, GPT-6 & Gemini"
+  },
+  "originality": {
+   "state": "ok",
+   "title": "AI Detector - Accurate AI Checker for ChatGPT, GPT-5 & Gemini"
+  },
+  "copyleaks": {
+   "state": "unsure",
+   "title": ""
+  },
+  "zerogpt": {
+   "state": "ok",
+   "title": "AI Detector - Trusted AI Checker for ChatGPT, GPT-6 & Gemini"
+  },
+  "huggingface": {
+   "state": "ok",
+   "title": "Hugging Face – The AI community building the future."
+  },
+  "openrouter": {
+   "state": "ok",
+   "title": "OpenRouter"
+  },
+  "replicate": {
+   "state": "ok",
+   "title": "Replicate - Run AI with an API"
+  },
+  "fal": {
+   "state": "ok",
+   "title": "AI Model APIs & AI Inference for Generative Media | fal"
+  },
+  "together": {
+   "state": "ok",
+   "title": "Together AI | The AI Native Cloud"
+  },
+  "groq": {
+   "state": "ok",
+   "title": "Groq | Fast, Secure, Reliable AI Infrastructure"
+  },
+  "cohere": {
+   "state": "ok",
+   "title": "Enterprise AI: Private, Secure, Customizable | Cohere"
+  },
+  "rabbit": {
+   "state": "ok",
+   "title": "rabbit OS3 | rabbit"
+  }
+ }
+}
