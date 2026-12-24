@@ -231,7 +231,7 @@
   },
   "photoroom": {
    "state": "ok",
-   "title": "The Full AI Visual Editor for E‑commerce | Photoroom"
+   "title": "The AI Photo and Video Editor for E‑commerce | Photoroom"
   },
   "pixelcut": {
    "state": "ok",
@@ -777,6 +777,14 @@
    "state": "ok",
    "title": "Papago"
   },
+  "reverso": {
+   "state": "unsure",
+   "title": ""
+  },
+  "hellohai": {
+   "state": "ok",
+   "title": "HelloHai · Parlez une nouvelle langue avec un coach IA"
+  },
   "gamma": {
    "state": "unsure",
    "title": ""
@@ -1075,7 +1083,7 @@
   },
   "librechat": {
    "state": "ok",
-   "title": "LibreChat - The Open-Source AI Platform"
+   "title": "LibreChat: Open-Source, Self-Hosted ChatGPT Alternative"
   },
   "anythingllm": {
    "state": "ok",
