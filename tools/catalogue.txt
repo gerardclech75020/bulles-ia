@@ -1,0 +1,352 @@
+# Source du catalogue. Une plateforme par ligne, puis lancer : node tools/build.mjs
+# id | nom | url | société | pays (code ISO, vide si inconnu) | catégories (la 1re est la principale) | accès | mcp | description FR | description EN | concurrents (ids) | note;nombre d'avis;source;url
+# accès : F = entièrement gratuit ou open source, P = formule gratuite limitée, T = essai seulement, X = payant
+# mcp   : y = oui, p = partiel (offre payante, admin...), n = non, ? = non confirmé, vide = sans objet
+
+# --- Assistants généralistes
+chatgpt|ChatGPT|https://chatgpt.com|OpenAI|US|chat,image,search,agents|P|p|Assistant polyvalent : conversation, rédaction, recherche web, images, analyse de fichiers et code.|All-round assistant: chat, writing, web search, images, file analysis and code.|claude,gemini,copilot,grok,mistral|4.6;2678;G2;https://www.g2.com/products/openai-chatgpt
+claude|Claude|https://claude.ai|Anthropic|US|chat,writing,dev,agents|P|y|Assistant reconnu pour la rédaction, l'analyse de longs documents et le code, avec création d'applications et de documents.|Assistant known for writing, long-document analysis and code, and able to build apps and documents.|chatgpt,gemini,mistral,perplexity|4.6;460;G2;https://www.g2.com/products/Claude-AI/reviews
+gemini|Gemini|https://gemini.google.com|Google|US|chat,image,video,search|P|p|Assistant de Google relié à Gmail, Docs et Drive, capable de créer textes, images et vidéos.|Google's assistant, connected to Gmail, Docs and Drive, able to create text, images and video.|chatgpt,claude,copilot,perplexity|4.4;358;G2;https://g2.com/categories/ai-chatbots
+copilot|Microsoft Copilot|https://copilot.com|Microsoft|US|chat,image,productivity|P|n|Assistant de Microsoft présent dans Windows, Edge et, avec abonnement, dans Word, Excel et Teams.|Microsoft's assistant in Windows, Edge and, with a subscription, Word, Excel and Teams.|chatgpt,gemini,claude|4.4;47;G2 (Microsoft 365 Copilot);https://g2.com/categories/ai-chatbots
+grok|Grok|https://grok.com|xAI / SpaceX|US|chat,image,video,search|P|p|Assistant relié au réseau X, avec actualité en temps réel, images et vidéos.|Assistant tied into the X network, with real-time news, images and video.|chatgpt,gemini,claude,meta-ai|2.0;199;Trustpilot;https://ca.trustpilot.com/review/grok.com
+mistral|Mistral Le Chat|https://chat.mistral.ai|Mistral AI|FR|chat,search,dev|P|y|Assistant français rapide : conversation, recherche, analyse de documents et connecteurs.|Fast French assistant: chat, search, document analysis and connectors.|chatgpt,claude,deepseek,lumo|
+deepseek|DeepSeek|https://chat.deepseek.com|DeepSeek|CN|chat,dev|F|?|Assistant chinois gratuit, apprécié pour le raisonnement, les mathématiques et le code.|Free Chinese assistant, valued for reasoning, maths and code.|chatgpt,qwen,kimi,mistral|
+meta-ai|Meta AI|https://www.meta.ai|Meta|US|chat,image|P|n|Assistant de Meta, intégré à WhatsApp, Instagram et Messenger.|Meta's assistant, built into WhatsApp, Instagram and Messenger.|chatgpt,gemini,grok|
+perplexity|Perplexity|https://www.perplexity.ai|Perplexity AI|US|search,chat|P|p|Moteur de réponse qui cherche sur le web et cite ses sources.|Answer engine that searches the web and cites its sources.|chatgpt,gemini,kagi,genspark|4.4;312;G2;https://g2.com/categories/ai-chatbots
+poe|Poe|https://poe.com|Quora|US|chat,image|P|?|Accès à de nombreux modèles d'IA et à des bots communautaires avec un seul compte.|One account for many AI models and community-made bots.|openrouter,monica,duckai|
+qwen|Qwen Chat|https://chat.qwen.ai|Alibaba|CN|chat,image,video,dev|F|?|Assistant d'Alibaba fondé sur les modèles Qwen : texte, images, vidéo et code.|Alibaba's assistant based on the Qwen models: text, images, video and code.|deepseek,kimi,zai,chatgpt|
+kimi|Kimi|https://www.kimi.com|Moonshot AI|CN|chat,dev,agents|P|?|Assistant chinois adapté aux très longs documents, au code et aux tâches d'agent.|Chinese assistant suited to very long documents, code and agent tasks.|deepseek,qwen,zai,claude|
+zai|Z.ai|https://chat.z.ai|Zhipu AI|CN|chat,dev,agents|P|?|Assistant et agent fondé sur les modèles GLM, orienté code et création de documents.|Assistant and agent based on the GLM models, geared to code and document creation.|deepseek,qwen,kimi|
+doubao|Doubao|https://www.doubao.com|ByteDance|CN|chat,image,education|F|?|Assistant grand public très utilisé en Chine, principalement en chinois.|Mass-market assistant widely used in China, mostly in Chinese.|ernie,qwen,dola|
+dola|Dola|https://www.dola.com|ByteDance|CN|chat,image|F|?|Version internationale de l'assistant de ByteDance (anciennement Cici).|International version of ByteDance's assistant (formerly Cici).|doubao,chatgpt,meta-ai|
+ernie|ERNIE (Wenxin)|https://yiyan.baidu.com|Baidu|CN|chat,search|F|?|Assistant de Baidu pour la recherche, l'étude et la bureautique, surtout en chinois.|Baidu's assistant for search, study and office work, mostly in Chinese.|doubao,qwen,deepseek|
+minimax|MiniMax Agent|https://agent.minimax.io|MiniMax|CN|agents,dev,chat|P|?|Agent qui réalise des tâches complexes : code, sites, documents et recherche.|Agent that carries out complex tasks: code, sites, documents and research.|manus,genspark,kimi|
+duckai|Duck.ai|https://duck.ai|DuckDuckGo|US|chat|P|?|Conversation privée avec plusieurs modèles, sans création de compte.|Private chat with several models, no account needed.|lumo,venice,poe|
+venice|Venice|https://venice.ai|Venice AI|US|chat,image|P|?|Assistant centré sur la confidentialité et les modèles ouverts, pour texte et images.|Privacy-focused assistant using open models for text and images.|duckai,lumo,poe|
+lumo|Lumo|https://lumo.proton.me|Proton|CH|chat|P|?|Assistant confidentiel des créateurs de Proton Mail, avec historique chiffré.|Private assistant from the makers of Proton Mail, with encrypted history.|duckai,venice,mistral|
+huggingchat|HuggingChat|https://huggingface.co/chat|Hugging Face|US|chat,local|P|?|Interface de discussion pour essayer les meilleurs modèles ouverts.|Chat interface for trying the leading open models.|poe,openrouter,qwen|
+alexa|Alexa+|https://alexa.amazon.com/about|Amazon|US|chat,productivity|P|?|Assistant vocal d'Amazon repensé avec l'IA générative, pour la maison et le quotidien.|Amazon's voice assistant rebuilt with generative AI for home and daily life.|gemini,copilot,chatgpt|
+monica|Monica|https://monica.im|Butterfly Effect|SG|chat,writing,image|P|?|Extension de navigateur donnant accès à plusieurs modèles pour résumer, écrire et traduire.|Browser extension giving access to several models to summarise, write and translate.|sider,poe,copilot|
+sider|Sider|https://sider.ai|Sider AI|US|chat,writing,search|P|?|Barre latérale de navigateur pour discuter, résumer une page et comparer des modèles.|Browser sidebar for chatting, summarising pages and comparing models.|monica,poe,perplexity|
+arena|Arena|https://arena.ai|Arena (ex-LMArena)|US|api,chat,image|F|n|Compare deux IA à l'aveugle et publie un classement issu des votes du public.|Compares two AIs blind and publishes a ranking from public votes.|poe,openrouter,huggingchat|
+
+# --- Recherche et sciences
+notebook|Gemini Notebook|https://notebook.google.com|Google|US|search,education,voice|P|?|Anciennement NotebookLM : interroge vos propres documents et en tire résumés, quiz et podcasts.|Formerly NotebookLM: queries your own documents and turns them into summaries, quizzes and podcasts.|chatpdf,humata,elicit,notion|
+elicit|Elicit|https://elicit.com|Elicit|US|search|P||Trouve et résume des articles scientifiques, puis extrait leurs données en tableau.|Finds and summarises scientific papers, then extracts their data into tables.|consensus,scite,scispace|
+consensus|Consensus|https://consensus.app|Consensus|US|search|P||Répond à une question à partir d'études scientifiques publiées.|Answers a question using published scientific studies.|elicit,scite,perplexity|
+scite|Scite|https://scite.ai|Research Solutions|US|search|T||Montre si les citations d'un article le confirment ou le contredisent.|Shows whether citations of a paper support or contradict it.|elicit,consensus,semantic|4.7;25;G2;https://www.g2.com/products/scite-ai/reviews
+scispace|SciSpace|https://scispace.com|SciSpace|US|search,writing|P||Lit, explique et compare des articles scientifiques, avec aide à la revue de littérature.|Reads, explains and compares scientific papers, with literature review help.|elicit,consensus,jenni|
+researchrabbit|ResearchRabbit|https://www.researchrabbit.ai|ResearchRabbit|US|search|P||Explore la littérature scientifique sous forme de cartes de publications liées.|Explores scientific literature as maps of related papers.|connected,semantic,elicit|
+connected|Connected Papers|https://www.connectedpapers.com|Connected Papers|IL|search|P||Dessine un graphe des articles proches d'une publication donnée.|Draws a graph of papers close to a given publication.|researchrabbit,semantic,elicit|
+semantic|Semantic Scholar|https://www.semanticscholar.org|Allen Institute for AI|US|search|F||Moteur de recherche scientifique gratuit avec résumés automatiques.|Free scientific search engine with automatic summaries.|connected,researchrabbit,consensus|
+storm|STORM|https://storm.genie.stanford.edu|Stanford University|US|search,writing|F||Projet de recherche qui rédige un article de type encyclopédique avec ses sources.|Research project that writes an encyclopedia-style article with sources.|perplexity,elicit,notebook|
+kagi|Kagi|https://kagi.com|Kagi|US|search|T||Moteur de recherche payant sans publicité, avec assistant et résumés.|Paid, ad-free search engine with an assistant and summaries.|perplexity,duckai|
+chatpdf|ChatPDF|https://www.chatpdf.com|ChatPDF|DE|search,education|P||Pose des questions à un fichier PDF et renvoie les passages concernés.|Ask questions of a PDF and get the relevant passages.|humata,notebook,scispace|
+humata|Humata|https://www.humata.ai|Humata|US|search,data|P||Interroge et résume des bibliothèques entières de documents.|Queries and summarises whole document libraries.|chatpdf,notebook|
+
+# --- Image
+midjourney|Midjourney|https://www.midjourney.com|Midjourney|US|image,video|X||Générateur d'images réputé pour son esthétique, avec animation courte.|Image generator renowned for its aesthetics, with short animation.|ideogram,firefly,leonardo,flux|4.4;100;G2;https://www.g2.com/compare/leonardo-ai-vs-midjourney
+firefly|Adobe Firefly|https://firefly.adobe.com|Adobe|US|image,video,photo,design|P||Studio créatif d'Adobe relié à Photoshop, pour images, vidéos et sons.|Adobe's creative studio linked to Photoshop, for images, video and sound.|midjourney,canva,magnific,leonardo|4.4;335;G2;https://g2.com/compare/adobe-firefly-vs-midjourney-vs-promeai-vs-gimp
+ideogram|Ideogram|https://ideogram.ai|Ideogram|CA|image,design|P||Générateur d'images particulièrement à l'aise avec le texte : affiches, logos.|Image generator that is especially good with text: posters, logos.|midjourney,recraft,firefly|
+leonardo|Leonardo.Ai|https://leonardo.ai|Canva|AU|image,video,3d|P||Création d'images et d'éléments graphiques pour le jeu, la publicité et l'illustration.|Creates images and graphic assets for games, advertising and illustration.|midjourney,magnific,krea,seaart|4.5;33;G2;https://www.g2.com/compare/leonardo-ai-vs-midjourney
+recraft|Recraft|https://www.recraft.ai|Recraft|GB|image,design|P||Images et illustrations vectorielles dans un style de marque constant.|Vector illustrations and images in a consistent brand style.|ideogram,firefly,canva|4.7;457;G2;https://www.g2.com/categories/ai-image-generators/small-business
+krea|Krea|https://www.krea.ai|Krea|US|image,video|P||Studio réunissant de nombreux modèles, avec génération en temps réel et agrandissement.|Studio gathering many models, with real-time generation and upscaling.|magnific,leonardo,higgsfield|
+flux|FLUX|https://bfl.ai|Black Forest Labs|DE|image,api,local|P||Famille de modèles d'images allemands, dont certains en poids ouverts.|German family of image models, some with open weights.|stability,midjourney,ideogram|
+stability|Stable Diffusion|https://stability.ai|Stability AI|GB|image,local,api|P||Modèle d'images ouvert, à installer chez soi ou à utiliser par API.|Open image model to install locally or use through an API.|flux,comfyui,civitai|
+magnific|Magnific (ex-Freepik)|https://www.magnific.com|Magnific|ES|image,video,photo,design|P||Banque de ressources graphiques devenue plateforme créative, réputée pour l'agrandissement d'images.|Graphic stock library turned creative platform, known for image upscaling.|canva,krea,firefly,leonardo|3.0;2000;Trustpilot (Freepik);https://www.trustpilot.com/review/freepik.com
+canva|Canva|https://www.canva.com|Canva|AU|design,image,slides,video,marketing|P||Outil de création graphique pour tous, enrichi de fonctions d'IA pour images, textes et présentations.|Design tool for everyone, with AI features for images, text and presentations.|adobeexpress,magnific,figma,msdesigner|4.7;7473;G2;https://www.g2.com/compare/canva-vs-notion
+adobeexpress|Adobe Express|https://www.adobe.com/express/|Adobe|US|design,image,video|P||Création rapide de visuels et de courtes vidéos avec l'IA Firefly.|Quick visuals and short videos powered by Firefly AI.|canva,msdesigner,picsart|
+msdesigner|Microsoft Designer|https://designer.microsoft.com|Microsoft|US|design,image|P||Crée des visuels, invitations et publications à partir d'une description.|Creates visuals, invitations and posts from a description.|canva,adobeexpress|
+playground|Playground|https://playgroundai.com|Playground|US|image,design|P||Création de logos, t-shirts et visuels à partir de modèles à modifier par texte.|Creates logos, t-shirts and visuals from templates you edit with text.|canva,ideogram,recraft|4.4;;G2;https://g2.com/products/playground-ai/competitors/alternatives
+seaart|SeaArt|https://www.seaart.ai|SeaArt|SG|image,video|P||Communauté de création d'images et de vidéos avec des milliers de styles.|Community for creating images and video with thousands of styles.|civitai,leonardo,nightcafe|
+civitai|Civitai|https://civitai.com|Civitai|US|image,local,api|P||Grande bibliothèque communautaire de modèles et de styles d'images. Contenus adultes possibles.|Large community library of image models and styles. May contain adult content.|seaart,comfyui,stability|
+nightcafe|NightCafe|https://creator.nightcafe.studio|NightCafe Studio|AU|image|P||Générateur d'art convivial avec défis quotidiens et communauté.|Friendly art generator with daily challenges and a community.|starryai,seaart,craiyon|
+starryai|starryai|https://starryai.com|starryai|US|image|P||Application mobile et web simple pour créer des images artistiques.|Simple mobile and web app for creating artistic images.|nightcafe,craiyon|
+craiyon|Craiyon|https://www.craiyon.com|Craiyon|US|image|P||Générateur d'images très simple, anciennement DALL·E mini.|Very simple image generator, formerly DALL·E mini.|nightcafe,starryai|
+dreamina|Dreamina|https://dreamina.capcut.com|ByteDance|CN|image,video|P||Images et vidéos générées par les modèles Seedream et Seedance de ByteDance.|Images and video generated by ByteDance's Seedream and Seedance models.|kling,flow,capcut|
+comfyui|ComfyUI|https://www.comfy.org|Comfy Org|US|image,video,local|F||Interface à nœuds open source pour composer ses propres chaînes de génération.|Open-source node interface for building your own generation pipelines.|stability,civitai,krea|
+
+# --- Retouche photo
+photoroom|Photoroom|https://www.photoroom.com|Photoroom|FR|photo,image,marketing|P||Détoure les produits et crée des photos prêtes pour la vente en ligne.|Cuts out products and creates photos ready for online selling.|pixelcut,picsart,clipdrop|1.5;210;Trustpilot;https://uk.trustpilot.com/review/www.photoroom.com
+pixelcut|Pixelcut|https://www.pixelcut.ai|Pixelcut|US|photo|P||Suppression d'arrière-plan, agrandissement et photos de produits.|Background removal, upscaling and product photos.|photoroom,picsart,clipdrop|
+picsart|Picsart|https://picsart.com|Picsart|US|photo,design,video|P||Éditeur photo et vidéo mobile riche en effets et outils d'IA.|Mobile photo and video editor packed with effects and AI tools.|canva,photoroom,capcut|4.5;765;Trustpilot;https://uk.trustpilot.com/review/www.picsart.com
+clipdrop|Clipdrop|https://clipdrop.co|Jasper|US|photo,image|P||Boîte à outils : détourage, nettoyage, lumière et agrandissement.|Toolbox: cut-out, clean-up, relighting and upscaling.|photoroom,pixelcut,letsenhance|
+remini|Remini|https://remini.ai|Bending Spoons|IT|photo|P||Restaure et améliore les visages et photos anciennes ou floues.|Restores and enhances faces and old or blurry photos.|letsenhance,topaz,picsart|
+topaz|Topaz Labs|https://www.topazlabs.com|Topaz Labs|US|photo,video|X||Amélioration professionnelle de photos et vidéos : netteté, bruit, résolution.|Professional photo and video enhancement: sharpness, noise, resolution.|letsenhance,remini,magnific|
+letsenhance|Let's Enhance|https://letsenhance.io|Let's Enhance|US|photo|P||Agrandit et améliore des images, notamment pour l'impression.|Upscales and improves images, notably for print.|topaz,remini,clipdrop|
+photoai|Photo AI|https://photoai.com|Pieter Levels|NL|photo,image|X||Crée des séances photo virtuelles de vous à partir de quelques portraits.|Creates virtual photo shoots of you from a few portraits.|aragon,remini|
+aragon|Aragon.ai|https://www.aragon.ai|Aragon AI|US|photo|X||Portraits professionnels générés à partir de vos selfies.|Professional headshots generated from your selfies.|photoai,remini|
+
+# --- Vidéo
+runway|Runway|https://runway.com|Runway|US|video,image|P||Référence de la vidéo générative pour le cinéma, la publicité et les effets.|A benchmark in generative video for film, advertising and effects.|kling,flow,luma,pika,higgsfield|
+kling|Kling AI|https://kling.ai|Kuaishou|CN|video,image|P||Vidéos réalistes à partir de texte ou d'images, avec mouvements soignés.|Realistic video from text or images, with polished motion.|runway,hailuo,flow,dreamina|
+flow|Google Flow|https://flow.google.com|Google|US|video,image|P||Studio de Google pour créer images et séquences vidéo sonorisées.|Google's studio for creating images and video clips with sound.|runway,kling,ltx|
+luma|Luma|https://lumalabs.ai|Luma AI|US|video,image,agents|P||Création de vidéos et d'images, désormais pilotée par des agents créatifs.|Video and image creation, now driven by creative agents.|runway,pika,kling|
+pika|Pika|https://pika.art|Pika Labs|US|video,image|P||Vidéos courtes et effets amusants, pensés pour les réseaux sociaux.|Short videos and fun effects made for social media.|runway,luma,pixverse|
+hailuo|Hailuo AI|https://hailuoai.video|MiniMax|CN|video|P||Vidéos à partir de texte, d'images et de personnages de référence.|Video from text, images and reference characters.|kling,vidu,pixverse|
+pixverse|PixVerse|https://pixverse.ai|AIsphere|CN|video|P||Vidéos et effets rapides, très utilisés sur mobile.|Fast video and effects, popular on mobile.|pika,vidu,hailuo|
+vidu|Vidu|https://www.vidu.com|Shengshu Technology|CN|video|P||Vidéos avec personnages cohérents à partir d'images de référence.|Video with consistent characters from reference images.|kling,hailuo,pixverse|
+higgsfield|Higgsfield|https://higgsfield.ai|Higgsfield|US|video,image,marketing|P||Suite créative réunissant plusieurs modèles, avec mouvements de caméra prêts à l'emploi.|Creative suite gathering several models, with ready-made camera moves.|runway,krea,pollo,kling|4.0;2000;Trustpilot;https://www.trustpilot.com/review/higgsfield.ai
+pollo|Pollo AI|https://pollo.ai|Pollo AI||video,image|P||Portail donnant accès à plusieurs modèles de vidéo et d'image.|Portal to several video and image models.|higgsfield,krea,pixverse|
+ltx|LTX Studio|https://ltx.io/studio|Lightricks|IL|video|P||Du scénario au storyboard puis à la vidéo, plan par plan.|From script to storyboard to video, shot by shot.|flow,runway,higgsfield|
+viggle|Viggle|https://viggle.ai|Viggle|CA|video,misc|P||Fait danser ou bouger un personnage en reproduisant une vidéo modèle.|Makes a character dance or move by copying a reference video.|krikey,pika|
+kaiber|Kaiber|https://kaiber.ai|Kaiber|US|video,music|T||Vidéos artistiques et clips musicaux réagissant au son.|Artistic video and music clips that react to sound.|runway,pika|
+capcut|CapCut|https://www.capcut.com|ByteDance|CN|video,photo|P||Montage vidéo grand public avec sous-titres, effets et génération par IA.|Mass-market video editing with captions, effects and AI generation.|veed,filmora,descript,clipchamp|
+veed|VEED|https://www.veed.io|VEED|GB|video,avatar|P||Montage en ligne avec sous-titres automatiques, avatars et traduction.|Online editing with automatic subtitles, avatars and translation.|capcut,descript,invideo|4.6;;G2;https://learn.g2.com/best-ai-video-generators
+descript|Descript|https://www.descript.com|Descript|US|video,voice,meeting|P||Monte vidéos et podcasts en modifiant simplement le texte transcrit.|Edit video and podcasts simply by editing the transcript.|capcut,veed,async|4.6;894;G2;https://g2.com/compare/descript-vs-elevenlabsio
+filmora|Filmora|https://filmora.wondershare.com|Wondershare|CN|video|T||Logiciel de montage accessible, complété par des outils d'IA.|Accessible editing software with added AI tools.|capcut,clipchamp,veed|
+clipchamp|Clipchamp|https://clipchamp.com|Microsoft|US|video,voice|P||Montage vidéo de Microsoft avec sous-titres et voix de synthèse.|Microsoft's video editor with captions and synthetic voices.|capcut,filmora,veed|
+invideo|InVideo|https://invideo.io|InVideo|US|video,marketing|P||Transforme une idée en vidéo complète avec images, voix et sous-titres.|Turns an idea into a complete video with footage, voice and captions.|pictory,fliki,veed|4.5;168;G2;https://www.g2.com/compare/opusclip-vs-invideo
+pictory|Pictory|https://pictory.ai|Pictory|US|video,marketing|T||Convertit articles, scripts et présentations en vidéos.|Converts articles, scripts and presentations into video.|invideo,fliki,lumen5|4.8;163;Capterra;https://www.capterra.com/p/229347/Pictory/reviews/
+fliki|Fliki|https://fliki.ai|Fliki|US|video,voice|P||Texte en vidéo avec un large choix de voix et de langues.|Text to video with a wide choice of voices and languages.|pictory,invideo,murf|4.7;355;Capterra;https://www.capterra.com/p/246351/Fliki/reviews/
+lumen5|Lumen5|https://lumen5.com|Lumen5|CA|video,marketing|P||Crée des vidéos de marque à partir d'articles de blog.|Creates branded videos from blog posts.|pictory,invideo|
+opus|OpusClip|https://www.opus.pro|Opus|US|video,marketing|P||Découpe une longue vidéo en clips courts et sous-titrés pour les réseaux.|Cuts a long video into short, captioned clips for social media.|captions,capcut,veed|4.6;118;G2;https://www.g2.com/compare/opusclip-vs-invideo
+captions|Captions|https://captions.ai|Captions|US|video,avatar|T||Montage automatique de vidéos face caméra, sous-titres et avatars.|Automatic editing of talking-head video, captions and avatars.|opus,capcut,heygen|
+
+# --- Avatars et doublage
+heygen|HeyGen|https://www.heygen.com|HeyGen|US|avatar,video,translate|P||Avatars parlants et traduction de vidéos avec synchronisation des lèvres.|Talking avatars and video translation with lip sync.|synthesia,did,colossyan,akool|4.8;1916;G2;https://learn.g2.com/best-ai-video-generators
+synthesia|Synthesia|https://www.synthesia.io|Synthesia|GB|avatar,video,education|P||Vidéos de formation et d'entreprise présentées par des avatars.|Training and corporate videos presented by avatars.|heygen,colossyan,did,vyond|4.6;2763;G2;https://learn.g2.com/best-ai-video-generators
+did|D-ID|https://www.d-id.com|D-ID|IL|avatar,video|T||Anime un portrait et crée des avatars capables de dialoguer.|Animates a portrait and creates avatars that can converse.|heygen,synthesia|4.6;;G2;https://learn.g2.com/best-ai-video-generators
+colossyan|Colossyan|https://www.colossyan.com|Colossyan|GB|avatar,education|T||Transforme des documents en vidéos et cours de formation avec avatars.|Turns documents into training videos and courses with avatars.|synthesia,heygen,vyond|4.6;;G2;https://learn.g2.com/best-ai-video-generators
+akool|Akool|https://akool.com|Akool|US|avatar,video,marketing|P||Avatars en direct, traduction vidéo et visuels publicitaires.|Live avatars, video translation and advertising visuals.|heygen,did,creatify|4.8;;G2;https://learn.g2.com/best-ai-video-generators
+vyond|Vyond|https://www.vyond.com|Vyond|US|avatar,video,education|T||Vidéos animées d'entreprise avec personnages et scénarios.|Animated business videos with characters and scenarios.|synthesia,colossyan,krikey|4.8;;G2;https://learn.g2.com/best-ai-video-generators
+krikey|Krikey AI|https://www.krikey.ai|Krikey|US|avatar,video,3d|P||Personnages 3D animés à partir de texte ou de vidéo, dans le navigateur.|3D characters animated from text or video, in the browser.|viggle,vyond|
+rask|Rask AI|https://www.rask.ai|Rask AI|US|avatar,translate,voice|T||Doublage et localisation de vidéos dans de nombreuses langues.|Video dubbing and localisation in many languages.|heygen,elevenlabs|
+
+# --- Musique
+suno|Suno|https://suno.com|Suno|US|music|P||Compose des chansons complètes, paroles et voix comprises, à partir d'une phrase.|Composes full songs, lyrics and vocals included, from a sentence.|udio,flowmusic,stableaudio|1.5;571;Trustpilot;https://uk.trustpilot.com/review/www.suno.ai
+udio|Udio|https://www.udio.com|Uncharted Labs|US|music|P||Création musicale par IA ; des avis signalent la suppression du téléchargement.|AI music creation; some reviews report that downloads were removed.|suno,flowmusic|1.5;57;Trustpilot;https://ca.trustpilot.com/review/udio.com
+flowmusic|Google Flow Music|https://www.flowmusic.app|Google|US|music|P||Anciennement Riffusion puis Producer : chansons créées en dialoguant avec l'IA.|Formerly Riffusion then Producer: songs made in conversation with the AI.|suno,udio|
+stableaudio|Stable Audio|https://stableaudio.com|Stability AI|GB|music,voice|P||Musiques instrumentales et effets sonores à partir d'une description.|Instrumental music and sound effects from a description.|suno,mubert,beatoven|
+aiva|AIVA|https://www.aiva.ai|AIVA Technologies|LU|music|P||Assistant de composition pour musiques de film, de jeu et classiques, avec export MIDI.|Composition assistant for film, game and classical music, with MIDI export.|soundraw,beatoven|
+soundraw|SOUNDRAW|https://soundraw.io|SOUNDRAW|JP|music|P||Instrumentaux libres de droits à personnaliser section par section.|Royalty-free instrumentals you customise section by section.|mubert,beatoven,aiva|
+mubert|Mubert|https://mubert.com|Mubert|US|music|P||Musique d'ambiance libre de droits pour vidéos, podcasts et applications.|Royalty-free background music for video, podcasts and apps.|soundraw,beatoven|
+beatoven|Beatoven.ai|https://www.beatoven.ai|Beatoven|IN|music|P||Musique de fond adaptée à l'ambiance de chaque scène.|Background music matched to the mood of each scene.|soundraw,mubert|
+boomy|Boomy|https://boomy.com|Boomy|US|music|P||Crée un morceau en quelques clics, sans connaissance musicale.|Make a track in a few clicks with no musical knowledge.|suno,soundraw|
+moises|Moises|https://moises.ai|Music AI|US|music|P||Sépare voix et instruments, détecte accords et tempo pour s'exercer.|Separates vocals and instruments, detects chords and tempo for practice.|lalal,kits|
+lalal|LALAL.AI|https://www.lalal.ai|LALAL.AI|CH|music,voice|P||Isole voix et instruments d'un enregistrement avec précision.|Accurately isolates vocals and instruments from a recording.|moises,kits|
+kits|Kits AI|https://www.kits.ai|Kits AI|US|music,voice|P||Outils vocaux pour musiciens : conversion de voix, chœurs et séparation.|Vocal tools for musicians: voice conversion, harmonies and separation.|jammable,moises|
+jammable|Jammable|https://www.jammable.com|Jammable|GB|music,misc|P||Reprises de chansons avec des voix de la communauté (ex-Voicify).|Song covers using community voices (formerly Voicify).|kits,suno|
+
+# --- Voix et audio
+elevenlabs|ElevenLabs|https://elevenlabs.io|ElevenLabs|US|voice,translate,music,agents|P||Voix de synthèse très naturelles, clonage, doublage et agents vocaux.|Very natural synthetic voices, cloning, dubbing and voice agents.|murf,fishaudio,speechify,wellsaid|4.5;1352;G2;https://www.g2.com/products/elevenlabsio/reviews
+murf|Murf AI|https://murf.ai|Murf|US|voice|P||Voix off professionnelles pour formations, vidéos et publicités.|Professional voice-overs for training, video and advertising.|elevenlabs,wellsaid,speechify|4.7;1411;G2;https://www.g2.com/compare/elevenlabsio-vs-murf-ai
+speechify|Speechify|https://speechify.com|Speechify|US|voice,education|P||Lit à voix haute livres, PDF et pages web ; utile en cas de dyslexie.|Reads books, PDFs and web pages aloud; helpful for dyslexia.|elevenlabs,murf|4.5;19;G2 (Speechify Studio);https://www.g2.com/compare/resemble-ai-vs-speechify-studio-ai-voice-generator
+wellsaid|WellSaid|https://www.wellsaid.io|WellSaid Labs|US|voice|T||Voix off de qualité studio pour les équipes d'entreprise.|Studio-quality voice-overs for corporate teams.|murf,elevenlabs|4.7;107;G2;https://g2.com/sellers/wellsaid-labs-inc
+resemble|Resemble AI|https://www.resemble.ai|Resemble AI|US|detect,voice|T||Clonage vocal, et surtout détection de deepfakes et tatouage audio.|Voice cloning and, above all, deepfake detection and audio watermarking.|elevenlabs,gptzero|3.9;22;G2;https://www.g2.com/compare/resemble-ai-vs-wellsaid-studio
+fishaudio|Fish Audio|https://fish.audio|Fish Audio|US|voice,api|P||Synthèse et clonage de voix expressifs, avec grande bibliothèque communautaire.|Expressive speech synthesis and voice cloning, with a large community library.|elevenlabs,cartesia|
+cartesia|Cartesia|https://www.cartesia.ai|Cartesia|US|voice,api|P||Voix en temps réel à très faible délai pour agents vocaux.|Very low-latency real-time voices for voice agents.|elevenlabs,fishaudio|
+async|Async (ex-Podcastle)|https://async.com|Async|US|voice,video|P||Enregistre, nettoie et monte podcasts et vidéos.|Records, cleans up and edits podcasts and video.|descript,adobepodcast|
+adobepodcast|Adobe Podcast|https://podcast.adobe.com|Adobe|US|voice|P||Nettoie la voix et la rend digne d'un studio, dans le navigateur.|Cleans up speech to near-studio quality, in the browser.|async,descript,krisp|
+krisp|Krisp|https://krisp.ai|Krisp|US|meeting,voice|P||Supprime les bruits de fond en réunion et prend des notes.|Removes background noise in meetings and takes notes.|otter,adobepodcast,fireflies|
+voicemod|Voicemod|https://www.voicemod.net|Voicemod|ES|voice,misc|P||Change votre voix en temps réel pour le jeu et le streaming.|Changes your voice in real time for gaming and streaming.|kits,elevenlabs|
+wispr|Wispr Flow|https://wisprflow.ai|Wispr|US|voice,productivity|P||Dictée intelligente qui met en forme le texte dans toutes vos applications.|Smart dictation that formats text in all your apps.|superwhisper,otter|
+superwhisper|Superwhisper|https://superwhisper.com|Superwhisper|CA|voice,productivity,local|P||Dictée vocale pouvant fonctionner hors ligne sur l'ordinateur.|Voice dictation that can run offline on your computer.|wispr,otter|
+
+# --- Vibe coding
+lovable|Lovable|https://lovable.dev|Lovable|SE|vibe,nocode|P|y|Crée une application web complète en discutant, sans coder.|Builds a complete web app through chat, no coding needed.|bolt,v0,base44,replit|4.6;371;G2;https://www.g2.com/compare/bolt-new-vs-lovable
+bolt|Bolt|https://bolt.new|StackBlitz|US|vibe,nocode|P|y|Génère, exécute et publie sites et applications dans le navigateur.|Generates, runs and publishes sites and apps in the browser.|lovable,v0,replit|4.3;86;G2;https://www.g2.com/compare/bolt-new-vs-lovable
+v0|v0|https://v0.app|Vercel|US|vibe,design,dev|P|y|Crée interfaces et applications web React à partir d'une description.|Creates React interfaces and web apps from a description.|lovable,bolt,stitch|
+replit|Replit|https://replit.com|Replit|US|vibe,dev,nocode|P|y|Agent et environnement en ligne pour créer, héberger et publier une application.|Agent and online environment to build, host and publish an app.|lovable,bolt,base44|4.5;;G2;https://learn.g2.com/best-ai-app-builder
+base44|Base44|https://base44.com|Wix|IL|vibe,nocode|P|?|Application avec base de données et connexion, prête à l'emploi, par simple dialogue.|Ready-to-use app with database and login, through simple chat.|lovable,bolt,emergent|
+emergent|Emergent|https://emergent.sh|Emergent|US|vibe,nocode|P|?|Agents qui conçoivent et déploient des applications web et mobiles.|Agents that design and deploy web and mobile apps.|lovable,base44,rork|
+rork|Rork|https://rork.com|Rork|US|vibe,nocode|P|?|Crée des applications mobiles iOS et Android par conversation.|Creates iOS and Android mobile apps through conversation.|emergent,flutterflow,replit|
+hostinger|Hostinger AI Builder|https://www.hostinger.com/horizons|Hostinger|LT|vibe,nocode|T|?|Sites, applications et jeux créés par IA, hébergement compris.|AI-made sites, apps and games, hosting included.|lovable,wix,durable|
+aistudio|Google AI Studio|https://aistudio.google.com|Google|US|vibe,api,dev|P|?|Banc d'essai des modèles Gemini, avec création d'applications par description.|Test bench for Gemini models, with app creation from a description.|openrouter,lovable,antigravity|
+dyad|Dyad|https://www.dyad.sh|Dyad|US|vibe,local|F|y|Créateur d'applications open source qui fonctionne sur votre ordinateur.|Open-source app builder that runs on your computer.|lovable,bolt|
+
+# --- Code professionnel
+grokbuild|Grok Build (ex-Cursor)|https://grok.com/build|SpaceX|US|dev,vibe|P|y|Éditeur de code avec agents, nouveau nom de Cursor depuis novembre 2026.|Code editor with agents, Cursor's new name since November 2026.|claudecode,devin,ghcopilot,antigravity|4.5;42;G2 (Cursor);https://www.g2.com/compare/cursor-vs-lovable
+claudecode|Claude Code|https://claude.com/product/claude-code|Anthropic|US|dev,agents,vibe|X|y|Agent de programmation dans le terminal, l'éditeur et l'application de bureau.|Coding agent in the terminal, the editor and the desktop app.|codex,grokbuild,ghcopilot,opencode|4.7;99;Gartner Peer Insights;https://www.gartner.com/reviews/market/enterprise-ai-coding-agents
+codex|Codex|https://openai.com/codex|OpenAI|US|dev,agents,vibe|P|y|Agent de programmation d'OpenAI, relié à ChatGPT.|OpenAI's coding agent, linked to ChatGPT.|claudecode,grokbuild,devin|
+ghcopilot|GitHub Copilot|https://github.com/features/copilot|GitHub (Microsoft)|US|dev,agents|P|y|Complétion de code et agents intégrés à GitHub et aux éditeurs courants.|Code completion and agents built into GitHub and popular editors.|grokbuild,claudecode,jetbrains|4.5;285;G2;https://www.g2.com/compare/github-copilot-vs-google-google-gemini
+devin|Devin (et ex-Windsurf)|https://devin.ai|Cognition|US|dev,agents|P|y|Ingénieur logiciel autonome ; Windsurf est devenu Devin Desktop en juin 2026.|Autonomous software engineer; Windsurf became Devin Desktop in June 2026.|claudecode,codex,grokbuild,factory|4.2;28;G2 (Windsurf);https://www.g2.com/compare/lovable-vs-exafunction-windsurf
+antigravity|Google Antigravity|https://antigravity.google|Google|US|dev,agents,vibe|P|y|Plateforme d'agents de Google pour le code et le travail.|Google's agent platform for coding and work.|grokbuild,codex,claudecode|
+kiro|Kiro|https://kiro.dev|Amazon|US|dev,agents|P|y|Éditeur d'Amazon qui part de spécifications avant de coder.|Amazon's editor that starts from specifications before coding.|grokbuild,ghcopilot,antigravity|
+trae|TRAE|https://www.trae.ai|ByteDance|CN|dev,vibe|P|y|Éditeur de code avec agents, proposé par ByteDance.|Code editor with agents, from ByteDance.|grokbuild,kiro,antigravity|
+jetbrains|JetBrains AI|https://www.jetbrains.com/ai/|JetBrains|CZ|dev|P|y|Assistance et agents dans IntelliJ, PyCharm et les autres outils JetBrains.|Assistance and agents in IntelliJ, PyCharm and other JetBrains tools.|ghcopilot,grokbuild|
+zed|Zed|https://zed.dev|Zed Industries|US|dev|P|y|Éditeur de code open source très rapide, avec agents intégrés.|Very fast open-source code editor with built-in agents.|grokbuild,trae|
+cline|Cline|https://cline.bot|Cline (Replit)|US|dev,local,agents|F|y|Agent de code open source pour éditeur ; son rachat par Replit a été annoncé fin 2026.|Open-source coding agent for editors; its acquisition by Replit was announced in late 2026.|kilo,opencode,aider|
+kilo|Kilo Code|https://kilo.ai|Kilo|US|dev,local|F|y|Agent de code open source pour éditeur, terminal et cloud.|Open-source coding agent for editor, terminal and cloud.|cline,opencode|
+opencode|OpenCode|https://opencode.ai|OpenCode|US|dev,local|F|y|Agent de code open source en terminal, compatible avec tout modèle.|Open-source terminal coding agent that works with any model.|claudecode,aider,cline|
+aider|Aider|https://aider.chat|Aider|US|dev,local|F|?|Programmation en binôme avec l'IA dans le terminal, open source.|Open-source AI pair programming in the terminal.|opencode,claudecode|
+warp|Warp|https://www.warp.dev|Warp|US|dev,agents|P|y|Terminal moderne enrichi d'agents de développement.|Modern terminal enhanced with development agents.|claudecode,opencode|
+amp|Amp|https://ampcode.com|Amp|US|dev,agents|P|y|Agent de code issu de Sourcegraph, pour terminal et éditeur.|Coding agent that grew out of Sourcegraph, for terminal and editor.|claudecode,codex,factory|
+factory|Factory|https://factory.com|Factory|US|dev,agents|T|y|Agents « Droids » pour tout le cycle de développement en entreprise.|"Droids" agents for the whole enterprise development cycle.|devin,amp,claudecode|
+qodo|Qodo|https://www.qodo.ai|Qodo|IL|dev|P|?|Revue de code et contrôle qualité automatisés.|Automated code review and quality checks.|ghcopilot,devin|
+
+# --- No-code et sites
+bubble|Bubble|https://bubble.io|Bubble|US|nocode|P||Constructeur visuel d'applications web et mobiles, avec aide de l'IA.|Visual web and mobile app builder with AI help.|flutterflow,softr,lovable,glide|4.4;166;G2;https://www.g2.com/compare/bubble-vs-flutterflow
+flutterflow|FlutterFlow|https://www.flutterflow.io|FlutterFlow|US|nocode|P||Applications mobiles conçues visuellement, avec export du code Flutter.|Visually designed mobile apps with Flutter code export.|bubble,rork,glide|4.5;29;G2;https://www.g2.com/products/flutterflow/reviews
+softr|Softr|https://www.softr.io|Softr|DE|nocode|P||Portails et outils internes créés à partir de vos données.|Portals and internal tools built from your data.|glide,bubble,airtable|4.7;;G2;https://learn.g2.com/best-ai-app-builder
+glide|Glide|https://www.glideapps.com|Glide|US|nocode|P||Transforme un tableur en application métier.|Turns a spreadsheet into a business app.|softr,bubble,airtable|4.7;802;G2;https://www.g2.com/compare/flutterflow-vs-glide-2023-07-10
+framer|Framer|https://www.framer.com|Framer|NL|nocode,design|P||Sites web soignés, créés visuellement avec un agent de design.|Polished websites, designed visually with a design agent.|webflow,wix,relume|
+webflow|Webflow|https://webflow.com|Webflow|US|nocode,design|P||Création visuelle de sites professionnels, avec CMS et fonctions d'IA.|Visual building of professional sites, with CMS and AI features.|framer,wix,10web|4.4;989;G2;https://www.g2.com/compare/bubble-vs-webflow
+goodbarber|GoodBarber|https://www.goodbarber.com|GoodBarber|FR|nocode|T||Constructeur français d'applications mobiles, de contenu ou de vente en ligne, sans coder. L'IA y est un complément.|French no-code builder for content and shopping mobile apps. AI is an add-on, not the core.|glide,flutterflow,bubble,wix|3.7;24;Capterra;https://www.capterra.com/p/140926/GoodBarber
+wix|Wix|https://www.wix.com|Wix|IL|nocode|P||Site web généré par IA puis modifiable librement, hébergement inclus.|AI-generated website you can freely edit, hosting included.|webflow,durable,hostinger,10web|
+durable|Durable|https://durable.com|Durable|CA|nocode,marketing|P||Site, facturation et marketing générés en quelques minutes pour artisans et indépendants.|Website, invoicing and marketing generated in minutes for small businesses.|wix,10web,hostinger|
+10web|10Web|https://10web.io|10Web|US|nocode|T||Sites et boutiques WordPress générés et hébergés par IA.|WordPress sites and shops generated and hosted with AI.|wix,durable,webflow|
+airtable|Airtable|https://www.airtable.com|Bending Spoons|IT|data,nocode,productivity|P||Base de données visuelle avec création d'applications et agents par IA.|Visual database with AI-powered app building and agents.|notion,softr,glide|4.6;;G2;https://learn.g2.com/best-ai-app-builder
+
+# --- Agents et automatisation
+manus|Manus|https://manus.im|Butterfly Effect|SG|agents,vibe,search|P|y|Agent autonome qui recherche, code et livre documents ou sites complets.|Autonomous agent that researches, codes and delivers complete documents or sites.|genspark,minimax,chatgpt|1.2;145;Trustpilot;https://www.trustpilot.com/review/manus.im
+genspark|Genspark|https://www.genspark.ai|Genspark|US|agents,slides,search|P|?|Espace de travail avec agents pour présentations, tableaux et recherches.|Workspace with agents for slides, sheets and research.|manus,perplexity,gamma|3.5;310;Trustpilot;https://www.trustpilot.com/review/genspark.ai
+n8n|n8n|https://n8n.io|n8n|DE|agents,nocode,local|P|y|Automatisation visuelle et agents d'IA, installable gratuitement chez soi.|Visual automation and AI agents, free to self-host.|zapier,make,activepieces,dify|4.7;283;G2;https://www.g2.com/products/N8N/reviews
+zapier|Zapier|https://zapier.com|Zapier|US|agents,nocode,productivity|P|y|Relie des milliers d'applications et automatise les tâches avec des agents.|Connects thousands of apps and automates tasks with agents.|make,n8n,activepieces|4.5;2066;G2;https://www.g2.com/compare/n8n-vs-zapier
+make|Make|https://www.make.com|Celonis|CZ|agents,nocode|P|y|Scénarios d'automatisation visuels, avec modules et agents d'IA.|Visual automation scenarios with AI modules and agents.|zapier,n8n,gumloop|4.6;308;G2;https://www.g2.com/compare/zapier-vs-n8n-vs-integromat-by-celonis-make
+activepieces|Activepieces|https://www.activepieces.com|Activepieces|US|agents,nocode,local|P|y|Automatisation open source, alternative à Zapier.|Open-source automation, an alternative to Zapier.|n8n,zapier,make|
+lindy|Lindy|https://www.lindy.ai|Lindy|US|agents,productivity|T|?|Assistants d'IA qui gèrent courriels, rendez-vous et suivis.|AI assistants that handle email, appointments and follow-ups.|gumloop,relevance,zapier|
+gumloop|Gumloop|https://www.gumloop.com|Gumloop|US|agents,nocode|P|?|Agents et flux de travail d'IA à assembler visuellement.|AI agents and workflows you assemble visually.|n8n,lindy,relevance|
+relevance|Relevance AI|https://relevanceai.com|Relevance AI|AU|agents,marketing|P|?|Équipes d'agents pour la vente et le marketing.|Teams of agents for sales and marketing.|lindy,gumloop,crewai|
+dify|Dify|https://dify.ai|LangGenius|US|agents,local,api|P|y|Plateforme open source pour créer applications et agents d'IA.|Open-source platform for building AI apps and agents.|langflow,n8n,stackai|
+langflow|Langflow|https://www.langflow.org|IBM|US|agents,local,api|F|y|Assemblage visuel open source d'agents et de recherche documentaire.|Open-source visual assembly of agents and document retrieval.|dify,n8n,crewai|
+crewai|CrewAI|https://www.crewai.com|CrewAI|US|agents,dev|P|y|Fait collaborer plusieurs agents aux rôles définis.|Makes several agents with defined roles work together.|langflow,autogpt,relevance|
+autogpt|AutoGPT|https://agpt.co|Significant Gravitas|GB|agents,local|P|?|Pionnier des agents autonomes, devenu plateforme d'automatisation.|Pioneer of autonomous agents, now an automation platform.|crewai,openclaw,n8n|
+stackai|StackAI|https://www.stackai.com|StackAI|US|agents,nocode|P|?|Agents d'entreprise sans code pour documents et processus.|No-code enterprise agents for documents and processes.|dify,gumloop|
+openclaw|OpenClaw|https://openclaw.ai|Projet open source / Open-source project|AT|agents,local|F|?|Assistant personnel open source installé chez soi et piloté par messagerie.|Open-source personal assistant you host yourself and control by messaging.|goose,autogpt,manus|
+goose|goose|https://goose-docs.ai|Block|US|agents,local,dev|F|y|Agent open source sur ordinateur, extensible par serveurs MCP.|Open-source desktop agent, extensible with MCP servers.|openclaw,claudecode,cline|
+
+# --- Écriture
+grammarly|Grammarly|https://www.grammarly.com|Superhuman|US|writing|P||Corrige et améliore les textes, surtout en anglais, partout où vous écrivez.|Corrects and improves text, mainly English, wherever you write.|quillbot,languagetool,wordtune|4.7;13386;G2;https://www.g2.com/compare/grammarly-vs-jasper-ai
+quillbot|QuillBot|https://quillbot.com|Learneo|US|writing,education,translate|P||Reformule, corrige, résume et traduit.|Paraphrases, corrects, summarises and translates.|grammarly,wordtune,languagetool|4.4;54;G2;https://www.g2.com/compare/grammarly-vs-quillbot-vs-jasper-ai
+languagetool|LanguageTool|https://languagetool.org|Learneo|DE|writing,translate|P||Correcteur multilingue performant en français, au cœur open source.|Multilingual checker that is strong in French, with an open-source core.|grammarly,quillbot,deepl|
+wordtune|Wordtune|https://www.wordtune.com|AI21 Labs|IL|writing|P||Propose des reformulations selon le ton souhaité.|Suggests rewrites to match the tone you want.|quillbot,grammarly|
+jasper|Jasper|https://www.jasper.ai|Jasper|US|marketing,writing,agents|T||Agents et contenus marketing respectant la voix de la marque.|Marketing agents and content that respect the brand voice.|copyai,writesonic,typeface|4.7;1269;G2;https://www.g2.com/compare/grammarly-vs-jasper-ai
+copyai|Copy.ai|https://www.copy.ai|Fullcast|US|marketing,writing|P||Textes et automatisations pour les équipes marketing et commerciales.|Copy and automation for marketing and sales teams.|jasper,writesonic,anyword|
+writesonic|Writesonic|https://writesonic.com|Writesonic|US|marketing,writing|T||Contenus et suivi de la visibilité d'une marque dans les moteurs d'IA.|Content and tracking of a brand's visibility in AI engines.|jasper,surfer,copyai|4.7;2113;G2;https://www.g2.com/compare/rytr-vs-anyword-vs-grammarly-vs-writesonic
+anyword|Anyword|https://www.anyword.com|Anyword|US|marketing,writing|T||Textes publicitaires avec prévision de performance.|Advertising copy with performance prediction.|jasper,copyai|4.8;1227;G2;https://g2.com/products/anyword/reviews
+sudowrite|Sudowrite|https://sudowrite.com|Sudowrite|US|writing|T||Compagnon d'écriture pour romans et nouvelles.|Writing companion for novels and short stories.|novelai,claude|
+novelai|NovelAI|https://novelai.net|Anlatan|US|writing,image|T||Écriture d'histoires et images de style anime.|Story writing and anime-style images.|sudowrite,character|
+jenni|Jenni|https://jenni.ai|Digital Science|GB|writing,education,search|P||Aide à la rédaction universitaire avec citations.|Academic writing help with citations.|scispace,quillbot,elicit|
+writer|Writer|https://writer.com|Writer|US|writing,agents,marketing|T|?|Plateforme d'IA d'entreprise pour contenus et agents métier.|Enterprise AI platform for content and business agents.|jasper,typeface|
+
+# --- Traduction
+deepl|DeepL|https://www.deepl.com|DeepL|DE|translate,writing,voice|P||Traduction de textes, de documents et de voix, réputée pour les langues européennes.|Text, document and voice translation, known for European languages.|googletranslate,papago,languagetool|2.5;689;Trustpilot;https://www.trustpilot.com/review/www.deepl.com
+googletranslate|Google Traduction|https://translate.google.com|Google|US|translate|F||Traduit textes, images, sites et conversations dans un très grand nombre de langues.|Translates text, images, websites and conversations in a very large number of languages.|deepl,papago|
+papago|Papago|https://papago.naver.com|Naver|KR|translate|F||Traducteur coréen, solide pour les langues asiatiques.|Korean translator that is strong in Asian languages.|deepl,googletranslate|
+
+# --- Présentations
+gamma|Gamma|https://gamma.app|Gamma|US|slides,nocode|P||Présentations, documents et pages web générés à partir d'une idée.|Presentations, documents and web pages generated from an idea.|beautiful,canva,pitch,presentations|3.9;28;G2;https://www.g2.com/products/gamma-ai/reviews_and_filters
+beautiful|Beautiful.ai|https://www.beautiful.ai|Beautiful.ai|US|slides|T||Diapositives qui se mettent en page toutes seules, pour les équipes.|Slides that lay themselves out, for teams.|gamma,pitch,plus|4.6;195;G2;https://g2.com/products/beautiful-ai-beautiful-ai/reviews
+pitch|Pitch|https://pitch.com|Pitch|DE|slides|P||Présentations collaboratives soignées, avec agent d'IA.|Polished collaborative presentations with an AI agent.|gamma,beautiful,canva|4.3;68;G2;https://www.g2.com/compare/pitch-pitch
+presentations|Presentations.AI|https://www.presentations.ai|Presentations.AI|US|slides|P||Crée des présentations professionnelles à partir d'une consigne ou d'un document.|Creates business presentations from a prompt or document.|gamma,beautiful,decktopus|
+plus|Plus AI|https://plusai.com|Plus|US|slides|T||Génère des diapositives directement dans PowerPoint et Google Slides.|Generates slides directly in PowerPoint and Google Slides.|slidesai,gamma|
+slidesai|SlidesAI|https://www.slidesai.io|SlidesAI|IN|slides|P||Transforme un texte en diapositives Google Slides ou PowerPoint.|Turns text into Google Slides or PowerPoint slides.|plus,gamma|
+decktopus|Decktopus|https://www.decktopus.com|Decktopus|US|slides|T||Présentations avec conseils d'orateur et suivi des lecteurs.|Presentations with speaker coaching and viewer analytics.|gamma,presentations|
+prezi|Prezi|https://prezi.com|Prezi|US|slides,education|P||Présentations dynamiques à zoom, avec génération par IA.|Dynamic zooming presentations with AI generation.|gamma,canva,pitch|
+napkin|Napkin AI|https://www.napkin.ai|Napkin AI|US|slides,design|P||Convertit un texte en schémas et infographies clairs.|Converts text into clear diagrams and infographics.|gamma,miro,canva|
+
+# --- Réunions
+otter|Otter.ai|https://otter.ai|Otter.ai|US|meeting,productivity|P||Transcrit les réunions en direct et en résume les décisions.|Transcribes meetings live and summarises decisions.|fireflies,fathom,tldv,granola|4.4;477;G2;https://www.g2.com/compare/fireflies-ai-vs-otter-ai
+fireflies|Fireflies.ai|https://fireflies.ai|Fireflies.ai|US|meeting,productivity|P||Enregistre, transcrit et rend consultables toutes vos réunions.|Records, transcribes and makes all your meetings searchable.|otter,fathom,tldv|4.8;723;G2;https://www.g2.com/compare/fireflies-ai-vs-otter-ai
+fathom|Fathom|https://www.fathom.ai|Superhuman|US|meeting|P||Comptes rendus de réunion instantanés, avec offre gratuite généreuse.|Instant meeting notes with a generous free plan.|fireflies,otter,granola|5.0;6955;G2;https://www.g2.com/compare/fathom-video-vs-granola
+tldv|tl;dv|https://tldv.io|tl;dv|DE|meeting|P||Enregistrement, extraits et résumés multilingues de réunions.|Multilingual meeting recording, clips and summaries.|fathom,fireflies,noota|4.7;499;G2;https://www.g2.com/compare/fathom-video-vs-tl-dv
+granola|Granola|https://www.granola.ai|Granola|GB|meeting,productivity|P||Bloc-notes qui complète vos notes de réunion, sans robot dans l'appel.|Notepad that completes your meeting notes, with no bot in the call.|fathom,otter,notion|4.8;30;G2;https://www.g2.com/compare/fathom-video-vs-granola
+noota|Noota|https://www.noota.io|Noota|FR|meeting|P||Assistant de réunion français, hébergé en Europe.|French meeting assistant hosted in Europe.|tldv,fireflies,granola|
+turboscribe|TurboScribe|https://turboscribe.ai|TurboScribe|US|meeting,voice,translate|P||Transcrit des fichiers audio et vidéo dans de nombreuses langues.|Transcribes audio and video files in many languages.|otter,descript|4.0;339;Trustpilot;https://nz.trustpilot.com/review/turboscribe.ai
+
+# --- Productivité
+notion|Notion|https://www.notion.com|Notion|US|productivity,writing,agents|P|y|Notes, bases de données et projets, avec agents qui y travaillent pour vous.|Notes, databases and projects, with agents that work in them for you.|coda,clickup,taskade|4.6;11822;G2;https://www.g2.com/compare/canva-vs-notion
+clickup|ClickUp|https://clickup.com|ClickUp|US|productivity,agents|P|?|Gestion de projets tout-en-un avec assistant et agents.|All-in-one project management with assistant and agents.|notion,taskade,motion|4.7;11420;G2;https://www.g2.com/compare/clickup-vs-taskade-taskade
+coda|Coda|https://coda.io|Superhuman|US|productivity,nocode|P||Documents interactifs mêlant texte, tableaux et automatisations.|Interactive documents mixing text, tables and automation.|notion,airtable|4.6;492;G2;https://www.g2.com/compare/clickup-vs-superhuman-coda
+superhuman|Superhuman|https://superhuman.com|Superhuman|US|productivity,writing|P||Suite réunissant messagerie, documents et assistant (maison mère de Grammarly).|Suite combining mail, docs and assistant (Grammarly's parent company).|notion,grammarly,copilot|
+taskade|Taskade|https://www.taskade.com|Taskade|US|productivity,agents,vibe|P|?|Tâches, cartes mentales, agents et petites applications d'équipe.|Tasks, mind maps, agents and small team apps.|notion,clickup|4.5;66;G2;https://www.g2.com/compare/clickup-vs-taskade-taskade
+motion|Motion|https://www.usemotion.com|Motion|US|productivity|T||Planifie automatiquement tâches et rendez-vous dans l'agenda.|Automatically schedules tasks and appointments in your calendar.|reclaim,clickup|
+reclaim|Reclaim|https://reclaim.ai|Dropbox|US|productivity|P||Agenda intelligent qui protège votre temps de concentration.|Smart calendar that protects your focus time.|motion|
+raycast|Raycast|https://www.raycast.com|Raycast|GB|productivity,chat|P|y|Lanceur d'applications rapide pour ordinateur, avec IA intégrée.|Fast desktop launcher with built-in AI.|copilot,wispr|
+dia|Dia|https://www.diabrowser.com|The Browser Company (Atlassian)|US|misc,productivity|P|?|Navigateur web conçu autour d'un assistant d'IA.|Web browser designed around an AI assistant.|comet,copilot|
+comet|Comet|https://www.perplexity.ai/comet|Perplexity AI|US|misc,agents,search|P|?|Navigateur de Perplexity capable d'agir sur les pages à votre place.|Perplexity's browser that can act on pages for you.|dia,perplexity|
+
+# --- Design et interfaces
+figma|Figma|https://www.figma.com|Figma|US|design,vibe,slides|P|y|Référence du design d'interface, avec prototypes et applications générés par IA.|The interface design standard, with AI-generated prototypes and apps.|uizard,framer,stitch,canva|4.7;1578;G2;https://www.g2.com/compare/figma-vs-miro-vs-marvel-vs-mural-vs-draw-io
+stitch|Google Stitch|https://stitch.google.com|Google|US|design,vibe|F|?|Maquettes d'interface et code à partir d'une description ou d'un croquis.|Interface mock-ups and code from a description or sketch.|uizard,figma,v0,visily|
+uizard|Uizard|https://uizard.io|Miro|DK|design|P||Maquettes d'applications et de sites accessibles aux non-designers.|App and website mock-ups for non-designers.|visily,stitch,figma|4.5;45;G2;https://www.g2.com/compare/miro-vs-uizard
+visily|Visily|https://www.visily.ai|Visily|US|design|P||Transforme captures d'écran et idées en maquettes modifiables.|Turns screenshots and ideas into editable mock-ups.|uizard,figma,stitch|
+relume|Relume|https://www.relume.ai|Relume|AU|design,nocode|P||Plan de site et maquettes à exporter vers Figma ou Webflow.|Site maps and wireframes to export to Figma or Webflow.|framer,webflow,uizard|
+looka|Looka|https://looka.com|Looka|CA|design,marketing|T||Logo et identité visuelle ; création gratuite, téléchargement payant.|Logo and brand identity; free to design, paid to download.|canva,recraft|
+khroma|Khroma|https://www.khroma.co|Khroma|US|design,misc|F||Apprend vos goûts pour proposer des palettes de couleurs.|Learns your taste to suggest colour palettes.|canva,looka|
+miro|Miro|https://miro.com|Bending Spoons|IT|design,productivity|P|?|Tableau blanc collaboratif avec diagrammes et synthèses par IA.|Collaborative whiteboard with AI diagrams and summaries.|figma,napkin|4.6;12609;G2;https://www.g2.com/compare/miro-vs-uizard
+interiorai|Interior AI|https://interiorai.com|Pieter Levels|NL|misc,design|X||Redécore une pièce à partir d'une photo, pour particuliers et agents immobiliers.|Redecorates a room from a photo, for homeowners and estate agents.|vizcom,photoai|
+vizcom|Vizcom|https://vizcom.com|Vizcom|US|design,3d|P||Transforme un croquis en rendu réaliste pour designers produit.|Turns a sketch into a realistic render for product designers.|krea,interiorai|
+
+# --- 3D et jeux
+meshy|Meshy|https://www.meshy.ai|Meshy|US|3d|P||Modèles 3D texturés à partir de texte ou d'image, pour jeux et impression 3D.|Textured 3D models from text or images, for games and 3D printing.|tripo,hyper3d,sloyd|4.8;16;Product Hunt;https://www.producthunt.com/products/meshy/reviews
+tripo|Tripo|https://www.tripo3d.ai|VAST|CN|3d|P||Génère rapidement des modèles 3D propres, avec squelette d'animation.|Quickly generates clean 3D models with animation rigs.|meshy,hyper3d,sloyd|4.7;601;Trustpilot;https://nz.trustpilot.com/review/tripo3d.ai
+hyper3d|Hyper3D Rodin|https://hyper3d.ai|Deemos|CN|3d|P||Modèles 3D détaillés à partir d'images ou de texte.|Detailed 3D models from images or text.|meshy,tripo|
+sloyd|Sloyd|https://www.sloyd.ai|Sloyd|NO|3d|P||Objets 3D paramétrables et optimisés pour les jeux.|Adjustable 3D objects optimised for games.|meshy,tripo|
+kaedim|Kaedim|https://www.kaedim3d.com|Kaedim|GB|3d|X||Production de modèles 3D pour studios à partir d'images.|3D asset production for studios from images.|meshy,hyper3d|
+spline|Spline|https://spline.design|Spline|US|3d,design|P||Design 3D interactif dans le navigateur, avec génération par IA.|Interactive 3D design in the browser with AI generation.|meshy,figma|
+scenario|Scenario|https://www.scenario.com|Scenario|US|3d,image|T||Visuels de jeu cohérents à partir de modèles entraînés sur votre style.|Consistent game art from models trained on your style.|leonardo,meshy|
+rosebud|Rosebud AI|https://rosebud.ai|Rosebud AI|US|3d,vibe|P||Crée et partage des jeux jouables en les décrivant.|Create and share playable games by describing them.|lovable,scenario|
+
+# --- Éducation
+khanmigo|Khanmigo|https://www.khanmigo.ai|Khan Academy|US|education|X||Tuteur qui guide l'élève sans donner la réponse ; outils gratuits pour enseignants.|Tutor that guides students without giving the answer; free tools for teachers.|magicschool,photomath,quizlet|4.0;;Common Sense Media;https://blog.khanacademy.org/four-stars-for-khanmigo-common-sense-media-rates-ai-tools-for-learning
+photomath|Photomath|https://photomath.com|Google|US|education|P||Résout un problème de maths photographié et explique les étapes.|Solves a photographed maths problem and explains the steps.|gauth,khanmigo|
+gauth|Gauth|https://www.gauthmath.com|ByteDance|CN|education|P||Aide aux devoirs pas à pas dans toutes les matières.|Step-by-step homework help in all subjects.|photomath,brainly|
+duolingo|Duolingo|https://www.duolingo.com|Duolingo|US|education,translate|P||Apprentissage ludique des langues, avec conversations par IA en option.|Playful language learning, with optional AI conversations.|quizlet,chatgpt|
+quizlet|Quizlet|https://quizlet.com|Quizlet|US|education|P||Cartes mémoire et tests créés à partir de vos cours.|Flashcards and tests created from your notes.|turbolearn,studyfetch,mindgrasp|
+brainly|Brainly|https://brainly.com|Brainly|PL|education|P||Entraide scolaire et tuteur d'IA.|Peer homework help and AI tutor.|gauth,quizlet|
+magicschool|MagicSchool|https://www.magicschool.ai|MagicSchool AI|US|education|P||Boîte à outils des enseignants : cours, évaluations, différenciation.|Teachers' toolbox: lessons, assessments, differentiation.|diffit,curipod,khanmigo|
+diffit|Diffit|https://www.diffit.me|Diffit|US|education|P||Adapte un texte au niveau de lecture de chaque élève.|Adapts a text to each student's reading level.|magicschool,curipod|
+curipod|Curipod|https://curipod.com|Curipod|NO|education,slides|P||Leçons interactives avec retour immédiat aux élèves.|Interactive lessons with instant student feedback.|magicschool,diffit|
+turbolearn|Turbolearn|https://www.turbo.ai|Turbo AI|US|education,meeting|P||Transforme cours et vidéos en notes, quiz et podcasts.|Turns lectures and videos into notes, quizzes and podcasts.|studyfetch,quizlet,notebook|
+studyfetch|StudyFetch|https://www.studyfetch.com|StudyFetch|US|education|P||Tuteur et fiches de révision fondés sur vos propres cours.|Tutor and revision sets based on your own course material.|turbolearn,quizlet,mindgrasp|
+mindgrasp|Mindgrasp|https://www.mindgrasp.ai|Mindgrasp|US|education|T||Résumés, cartes mémoire et réponses à partir de documents et vidéos.|Summaries, flashcards and answers from documents and videos.|studyfetch,turbolearn|
+
+# --- Données
+julius|Julius AI|https://julius.ai|Julius AI|US|data|P||Analyse vos fichiers et trace des graphiques en langage courant.|Analyses your files and draws charts in plain language.|hex,quadratic,chatgpt|
+hex|Hex|https://hex.tech|Hex|US|data,agents|P|?|Analyse de données collaborative avec agents, SQL et Python.|Collaborative data analysis with agents, SQL and Python.|julius,quadratic|
+quadratic|Quadratic|https://www.quadratichq.com|Quadratic|US|data|P||Tableur moderne avec agents, Python et SQL dans les cellules.|Modern spreadsheet with agents, Python and SQL in cells.|julius,hex,airtable|
+polymer|Polymer|https://www.polymersearch.com|Polymer|US|data|T||Tableaux de bord créés automatiquement et intégrables à un produit.|Automatically created dashboards you can embed in a product.|julius,hex|
+
+# --- Marketing et relation client
+surfer|Surfer|https://surfer.ai|Surfer|PL|marketing,writing|X||Optimise les contenus pour Google et les moteurs de réponse par IA.|Optimises content for Google and AI answer engines.|writesonic,jasper|4.8;543;G2;https://www.g2.com/compare/gptzero-vs-zerogpt-vs-surfer-surfer
+typeface|Typeface|https://www.typeface.ai|Typeface|US|marketing,image,writing|X||Campagnes multicanales aux couleurs de la marque, pour grandes entreprises.|On-brand multichannel campaigns for large companies.|jasper,writer|
+creatify|Creatify|https://creatify.ai|Creatify|US|marketing,video,avatar|P||Publicités vidéo générées à partir du lien d'un produit.|Video ads generated from a product link.|adcreative,akool,higgsfield|4.8;;G2;https://learn.g2.com/best-ai-video-generators
+adcreative|AdCreative.ai|https://www.adcreative.ai|Appier|TW|marketing,image|T||Visuels publicitaires avec score de performance estimé.|Ad visuals with an estimated performance score.|creatify,predis,canva|
+predis|Predis.ai|https://predis.ai|Predis.ai|IN|marketing,video|P||Publications et publicités pour réseaux sociaux, avec planification.|Social media posts and ads with scheduling.|adcreative,canva|
+fin|Fin (Intercom)|https://fin.ai|Fin / Salesforce|US|marketing,agents|T|?|Agent qui répond aux clients par messagerie, courriel et téléphone.|Agent that answers customers by chat, email and phone.|tidio,chatbase,crisp|4.5;3890;G2;https://www.g2.com/compare/fin-vs-tidio
+tidio|Tidio|https://www.tidio.com|Tidio|PL|marketing,agents|P|?|Messagerie et agent de service client pour petites boutiques.|Chat and customer service agent for small shops.|fin,crisp,chatbase|4.6;1908;G2;https://www.g2.com/compare/fin-vs-tidio
+crisp|Crisp|https://crisp.chat|Crisp|FR|marketing,agents|P|?|Service client français réunissant messagerie, base d'aide et IA.|French customer support platform combining chat, help centre and AI.|tidio,fin|
+chatbase|Chatbase|https://www.chatbase.com|Chatbase|CA|marketing,agents,nocode|P|?|Agent conversationnel entraîné sur vos contenus, à placer sur votre site.|Conversational agent trained on your content for your website.|tidio,fin,botpress|
+botpress|Botpress|https://botpress.com|Botpress|CA|agents,nocode|P|?|Plateforme de création d'agents conversationnels.|Platform for building conversational agents.|voiceflow,chatbase,dify|
+voiceflow|Voiceflow|https://www.voiceflow.com|Voiceflow|CA|agents,nocode,voice|P|?|Conception visuelle d'agents textuels et vocaux en équipe.|Visual, team-based design of text and voice agents.|botpress,chatbase|
+
+# --- Local et open source
+ollama|Ollama|https://ollama.com|Ollama|US|local,api|F|?|Télécharge et exécute des modèles ouverts sur son ordinateur.|Downloads and runs open models on your computer.|lmstudio,jan,anythingllm|
+lmstudio|LM Studio|https://lmstudio.ai|Element Labs|US|local,chat|F|y|Application de bureau pour dialoguer avec des modèles locaux.|Desktop app for chatting with local models.|ollama,jan,msty|
+jan|Jan|https://www.jan.ai|Menlo Research|SG|local,chat|F|y|Alternative open source à ChatGPT, utilisable hors ligne.|Open-source ChatGPT alternative that works offline.|lmstudio,ollama,librechat|
+librechat|LibreChat|https://www.librechat.ai|LibreChat|US|local,chat|F|y|Interface open source à héberger soi-même, compatible avec la plupart des modèles.|Self-hosted open-source interface that works with most models.|anythingllm,jan,cherry|
+anythingllm|AnythingLLM|https://anythingllm.com|Mintplex Labs|US|local,chat,agents|F|y|Discute avec vos documents en local, avec agents.|Chat with your documents locally, with agents.|librechat,msty,lmstudio|
+cherry|Cherry Studio|https://www.cherryai.com.cn|Cherry Studio|CN|local,chat|F|y|Poste de travail open source réunissant de nombreux fournisseurs d'IA.|Open-source workstation bringing together many AI providers.|librechat,msty|
+msty|Msty|https://msty.ai|Msty|US|local,chat|P|y|Application simple combinant modèles locaux et en ligne.|Simple app combining local and online models.|lmstudio,cherry,jan|
+
+# --- Compagnons
+character|Character.AI|https://character.ai|Character.AI|US|companion,chat|P||Dialogue avec des personnages fictifs créés par la communauté. Restrictions pour les mineurs.|Chat with fictional characters created by the community. Restrictions for minors.|replika,novelai|1.5;413;Trustpilot;https://dk.trustpilot.com/review/character.ai
+replika|Replika|https://replika.com|Luka|US|companion|P||Compagnon virtuel personnalisable avec avatar et mémoire.|Customisable virtual companion with avatar and memory.|character|3.5;417;Trustpilot;https://www.trustpilot.com/review/replika.com
+
+# --- Métiers
+harvey|Harvey|https://www.harvey.ai|Harvey|US|pro|X||IA pour cabinets d'avocats et services professionnels.|AI for law firms and professional services.|spellbook,doctrine|
+spellbook|Spellbook|https://spellbook.com|Spellbook|CA|pro|T||Relit et rédige des contrats, notamment dans Word.|Reviews and drafts contracts, notably in Word.|harvey,doctrine|
+doctrine|Doctrine|https://www.doctrine.fr|Doctrine|FR|pro,search|T||Recherche et assistant juridiques pour le droit français.|Legal research and assistant for French law.|harvey,spellbook|
+openevidence|OpenEvidence|https://www.openevidence.com|OpenEvidence|US|pro,search|F||Réponses médicales sourcées réservées aux professionnels de santé.|Sourced medical answers for healthcare professionals.|consensus,suki,nabla|
+nabla|Nabla|https://www.nabla.com|Nabla|FR|pro,meeting|T||Rédige les comptes rendus médicaux à partir de la consultation.|Writes clinical notes from the consultation.|suki,openevidence|
+suki|Suki|https://www.suki.ai|Suki|US|pro,voice|X||Assistant vocal de documentation pour les médecins.|Voice documentation assistant for doctors.|nabla,openevidence|
+
+# --- Détection
+gptzero|GPTZero|https://gptzero.me|Superhuman|US|detect,education|P||Estime si un texte a été écrit par une IA. Résultat indicatif, jamais une preuve.|Estimates whether a text was written by AI. Indicative only, never proof.|originality,copyleaks,zerogpt|4.3;101;G2;https://www.g2.com/products/gptzero/competitors/alternatives
+originality|Originality.ai|https://originality.ai|Originality.ai|CA|detect,writing|T||Détection d'IA et de plagiat pour éditeurs web.|AI and plagiarism detection for web publishers.|gptzero,copyleaks|
+copyleaks|Copyleaks|https://copyleaks.com|Copyleaks|US|detect,education|T||Détection de plagiat et de contenus d'IA en plusieurs langues.|Plagiarism and AI content detection in several languages.|gptzero,originality|
+zerogpt|ZeroGPT|https://www.zerogpt.com|ZeroGPT||detect|P||Détecteur de textes d'IA simple et gratuit, à prendre avec prudence.|Simple free AI text detector, to be treated with caution.|gptzero,originality|
+
+# --- Modèles et API
+huggingface|Hugging Face|https://huggingface.co|Hugging Face|US|api,local|P||Plateforme centrale des modèles ouverts, jeux de données et démonstrations.|The central platform for open models, datasets and demos.|replicate,civitai,ollama|
+openrouter|OpenRouter|https://openrouter.ai|OpenRouter|US|api,chat|P|?|Une seule clé pour accéder à des centaines de modèles d'IA.|One key to reach hundreds of AI models.|together,poe,replicate|
+replicate|Replicate|https://replicate.com|Cloudflare|US|api,image|T||Exécute des milliers de modèles ouverts par API, à l'usage.|Runs thousands of open models by API, pay as you go.|fal,huggingface,together|
+fal|fal|https://fal.ai|fal|US|api,image,video|T||API rapides pour les modèles d'images, de vidéo et de son.|Fast APIs for image, video and audio models.|replicate,together|
+together|Together AI|https://www.together.ai|Together AI|US|api|T||Infrastructure pour exécuter et adapter des modèles ouverts.|Infrastructure for running and fine-tuning open models.|groq,openrouter,fal|
+groq|Groq|https://groq.com|Groq|US|api|P||Exécution très rapide de modèles ouverts, à ne pas confondre avec Grok.|Very fast inference for open models, not to be confused with Grok.|together,openrouter|
+cohere|Cohere|https://cohere.com|Cohere|CA|api,agents,search|T|?|Modèles et assistant privés destinés aux entreprises.|Private models and assistant for businesses.|mistral,writer,together|
+
+# --- Divers
+rabbit|rabbit r1|https://www.rabbit.tech|rabbit|US|misc,agents|X|?|Petit appareil de poche dédié à un assistant d'IA.|Small pocket device dedicated to an AI assistant.|alexa,openclaw|
