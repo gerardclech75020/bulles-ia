@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bulles d'IA</title>
+<meta name="description" content="Annuaire libre et bilingue des applications d'IA générative. Free bilingual directory of generative AI apps.">
+<meta name="theme-color" content="#e9eff6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101722" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="./"><img src="icons/icon.svg" alt="" width="36" height="36"><span data-i18n="title"></span></a>
+    <div class="flags" role="group" data-i18n-label="language">
+      <button type="button" data-lang="fr" aria-label="Français" title="Français">
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path fill="#0055a4" d="M0 0h10v20H0z"/><path fill="#ef4135" d="M20 0h10v20H20z"/></svg>
+      </button>
+      <button type="button" data-lang="en" aria-label="English" title="English">
+        <svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="m0 0 60 40M60 0 0 40"/><path stroke="#c8102e" stroke-width="3" d="m0 0 60 40M60 0 0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg>
+      </button>
+    </div>
+    <input id="q" type="search" autocomplete="off" data-i18n-placeholder="search" data-i18n-label="search">
+    <div class="actions">
+      <button type="button" class="btn strong" id="openFilters"><span data-i18n="filter"></span><b id="filterCount" hidden></b></button>
+      <button type="button" class="btn" id="surprise"><span aria-hidden="true">🎲</span><span data-i18n="surprise"></span></button>
+      <button type="button" class="btn" id="openUpdate"><span aria-hidden="true">🔄</span><span data-i18n="analyse"></span><i id="updateDot" hidden></i></button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="group" data-i18n-label="categories"></div>
+</header>
+
+<main>
+  <div class="tools">
+    <p id="count" role="status"></p>
+    <button type="button" class="link" id="reset" hidden data-i18n="reset"></button>
+    <button type="button" class="btn slim" id="openSuggest"><span aria-hidden="true">＋</span><span data-i18n="suggest"></span></button>
+    <span class="grow"></span>
+    <label class="sort"><span data-i18n="sort"></span>
+      <select id="sort"><option value="name" data-i18n="sortName"></option><option value="rating" data-i18n="sortRating"></option></select>
+    </label>
+    <div class="seg" role="group" data-i18n-label="view">
+      <button type="button" data-view="bubbles" data-i18n="bubbles"></button>
+      <button type="button" data-view="az" data-i18n="az"></button>
+      <button type="button" data-view="cards" data-i18n="cards"></button>
+    </div>
+  </div>
+  <div id="results"></div>
+</main>
+
+<footer>
+  <button type="button" class="btn" id="openDonate"><span aria-hidden="true">💛</span><span data-i18n="donate"></span></button>
+  <button type="button" class="btn" id="install" hidden data-i18n="install"></button>
+  <button type="button" class="btn" id="openAbout" data-i18n="about"></button>
+  <p id="stamp"></p>
+</footer>
+
+<dialog id="filters" class="sheet" aria-labelledby="filtersTitle">
+  <form method="dialog">
+    <div class="dhead"><h2 id="filtersTitle" data-i18n="filterTitle"></h2><button class="x" data-i18n-label="close">✕</button></div>
+    <div class="dbody">
+      <fieldset><legend data-i18n="access"></legend><div class="opts" id="fFree"></div></fieldset>
+      <fieldset><legend data-i18n="minRating"></legend><div class="opts" id="fRating"></div></fieldset>
+      <fieldset><legend data-i18n="other"></legend><div class="opts">
+        <label class="opt"><input type="checkbox" id="fMcp"><span data-i18n="mcpOnly"></span></label>
+        <label class="opt"><input type="checkbox" id="fFav"><span data-i18n="favOnly"></span></label>
+      </div></fieldset>
+      <fieldset><legend data-i18n="origin"></legend><select id="fCountry" data-i18n-label="origin"></select></fieldset>
+      <fieldset><legend data-i18n="categories"></legend>
+        <div class="opts mode" id="fMode"></div>
+        <div class="opts grid" id="fCats"></div>
+      </fieldset>
+    </div>
+    <div class="dfoot"><button type="button" class="btn" id="fReset" data-i18n="reset"></button><button class="btn strong" id="fApply"></button></div>
+  </form>
+</dialog>
+
+<dialog id="detail" aria-labelledby="dName"></dialog>
+<dialog id="update" aria-labelledby="uTitle"></dialog>
+<dialog id="suggest" aria-labelledby="sTitle"></dialog>
+<dialog id="info" aria-labelledby="iTitle"></dialog>
+
+<noscript>Cette application a besoin de JavaScript. This app needs JavaScript.</noscript>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
