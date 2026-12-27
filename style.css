@@ -83,6 +83,7 @@ select { min-height: 40px; padding: 0 10px; border: 1px solid var(--line); borde
 .tag { display: inline-flex; align-items: center; gap: 6px; font-size: .85rem; padding: 2px 10px 2px 8px; border-radius: 13px; background: color-mix(in oklab, var(--c) var(--mix), var(--surface)); }
 .stars { background: linear-gradient(90deg, #e59a00 var(--p), var(--line) var(--p)); -webkit-background-clip: text; background-clip: text; color: transparent; letter-spacing: .05em; font-size: 1.1em; }
 .empty { text-align: center; padding: 60px 0; display: grid; gap: 10px; justify-items: center; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; }
 .warn { background: var(--warn); color: var(--warn-ink); padding: 10px 14px; border-radius: 12px; }
 footer { border-top: 1px solid var(--line); padding: 20px clamp(12px, 3vw, 32px) calc(20px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 footer p { color: var(--soft); font-size: .92rem; margin-left: auto; }

@@ -31,7 +31,7 @@ function h(tag, props = {}, ...kids) {
 }
 const norm = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 const host = u => new URL(u).hostname.replace(/^www\./, '');
-const date = d => d ? new Date(d).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric' }) : t('never');
+const date = d => d ? new Date(d).toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : t('never');
 const country = c => c ? new Intl.DisplayNames([lang], { type: 'region' }).of(c) : t('unknownCountry');
 const isFree = p => p.free === 'free' || p.free === 'freemium';
 const canMcp = p => p.mcp === 'yes' || p.mcp === 'partial';
@@ -225,7 +225,10 @@ function open(id, { history: hist = 'push' } = {}) {
       h('dl', {},
         row(t('address'), h('a', { href: p.url, target: '_blank', rel: 'noopener' }, host(p.url))),
         row(t('developer'), `${p.company}, ${country(p.country)}`),
-        row(t('access'), t(p.free)),
+        row(t('access'), t(p.free),
+          h('p', { class: 'by' }, p.checked ? t('accessChecked', date(p.checked)) : t('accessUnchecked')),
+          h('p', { class: 'links' }, p.pricing && h('a', { href: p.pricing, target: '_blank', rel: 'noopener' }, t('seePricing')),
+            h('button', { type: 'button', class: 'link', onclick: () => openReport(p) }, t('report')))),
         p.mcp && row(t('mcp'), t(p.mcp))),
       h('h3', {}, t('competitors')),
       h('div', { class: 'rivals' }, p.competitors.map(x => h('button', { type: 'button', class: 'rival', color: catById[byId[x].cats[0]].color, onclick: () => open(x, { history: 'replace' }) }, h('i', { class: 'dot' }), byId[x].name))),
@@ -356,6 +359,35 @@ function openSuggest(cat = '', name = '') {
   } }, t('sCopy'));
   dlg.replaceChildren(h('div', { class: 'dhead' }, h('h2', { id: 'sTitle' }, t('suggest')), h('button', { type: 'button', class: 'x', 'aria-label': t('close'), onclick: () => dlg.close() }, '✕')),
     h('div', { class: 'dbody' }, h('p', {}, t('sIntro')), field(t('sName'), inName), field(t('address'), inUrl), field(t('sCat'), inCat), field(t('sWhy'), inWhy), send && h('p', { class: 'by' }, t(byMail ? 'sMailNote' : 'sGithub')), msg),
+    h('div', { class: 'dfoot' }, copy, send || ''));
+  dlg.showModal();
+}
+
+/* ---------- Signaler un changement ---------- */
+function openReport(p) {
+  const dlg = $('#suggest'), cfg = window.APP_CONFIG ?? {};
+  const what = h('textarea', { rows: 4, maxlength: 600, required: true });
+  const msg = h('div', { 'aria-live': 'polite' });
+  const text = () => [`${t('sName')} : ${p.name} (${p.id})`, `${t('access')} : ${t(p.free)}`, `${t('rWhat')} : ${what.value.trim()}`].join('\n');
+  const ready = () => { if (what.value.trim()) return true; msg.replaceChildren(h('p', { class: 'warn' }, t('rMissing'))); return false; };
+  const send = cfg.formulaire && h('button', { type: 'button', class: 'btn strong', async onclick() {
+    if (!ready()) return;
+    send.disabled = true;
+    msg.replaceChildren(h('p', {}, t('sSending')));
+    const r = await fetch(cfg.formulaire, {
+      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ _subject: `${t('title')} : ${t('rTitle')}, ${p.name}`, message: text() }),
+    }).catch(() => null);
+    msg.replaceChildren(h('p', r?.ok ? {} : { class: 'warn' }, t(r?.ok ? 'rSent' : 'rFail')));
+    if (r?.ok) what.value = '';
+    send.disabled = false;
+  } }, t('sMail'));
+  const copy = h('button', { type: 'button', class: 'btn' + (send ? '' : ' strong'), async onclick() {
+    if (!ready()) return;
+    try { await navigator.clipboard.writeText(text()); msg.replaceChildren(h('p', {}, t('rCopied'))); } catch { msg.replaceChildren(h('pre', {}, text())); }
+  } }, t('rCopy'));
+  dlg.replaceChildren(h('div', { class: 'dhead' }, h('h2', { id: 'sTitle' }, `${t('rTitle')} : ${p.name}`), h('button', { type: 'button', class: 'x', 'aria-label': t('close'), onclick: () => dlg.close() }, '✕')),
+    h('div', { class: 'dbody' }, h('p', {}, t('rIntro')), h('label', { class: 'field-row' }, h('span', {}, t('rWhat')), what), send && h('p', { class: 'by' }, t('rNote')), msg),
     h('div', { class: 'dfoot' }, copy, send || ''));
   dlg.showModal();
 }
