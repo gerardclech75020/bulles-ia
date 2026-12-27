@@ -34,9 +34,17 @@ readFileSync(new URL('tools/catalogue.txt', root), 'utf8').split(/\r?\n/).forEac
 const ids = new Set();
 for (const p of items) { if (ids.has(p.id)) errors.push(`identifiant en double : ${p.id}`); ids.add(p.id); }
 for (const p of items) for (const c of p.competitors) if (!ids.has(c) || c === p.id) errors.push(`${p.id} : concurrent inconnu « ${c} »`);
+// Date de contrôle de l'accès et page de tarifs officielle (tools/acces.txt).
+const byId = Object.fromEntries(items.map(p => [p.id, p]));
+readFileSync(new URL('tools/acces.txt', root), 'utf8').split(/\r?\n/).forEach((line, i) => {
+  if (!line.trim() || line.startsWith('#')) return;
+  const [id, day, link] = line.split('|').map(s => s.trim());
+  if (!byId[id] || byId[id].checked || !/^\d{4}-\d\d-\d\d$/.test(day) || isNaN(new Date(day)) || !link?.startsWith('https://')) return errors.push(`acces.txt ligne ${i + 1} : « ${line} »`);
+  Object.assign(byId[id], { checked: day, pricing: link });
+});
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const updated = new Date().toISOString().slice(0, 10);
 writeFileSync(new URL('data/platforms.json', root), `{"updated":"${updated}","platforms":[\n${items.map(p => JSON.stringify(p)).join(',\n')}\n]}\n`);
 const used = new Set(items.flatMap(p => p.cats));
-console.log(`${items.length} plateformes, ${items.filter(p => p.rating).length} notées, ${used.size}/${cats.size} catégories utilisées.`);
+console.log(`${items.length} plateformes, ${items.filter(p => p.rating).length} notées, ${items.filter(p => p.checked).length} accès vérifiés, ${used.size}/${cats.size} catégories utilisées.`);
