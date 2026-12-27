@@ -6,6 +6,8 @@ gemini|2026-12-27|https://gemini.google/subscriptions/
 mistral|2026-12-27|https://mistral.ai/pricing
 perplexity|2026-12-27|https://www.perplexity.ai/pro
 midjourney|2026-12-27|https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+ideogram|2026-12-27|https://ideogram.ai/pricing/
+photoroom|2026-12-27|https://www.photoroom.com/pricing
 recraft|2026-12-27|https://www.recraft.ai/pricing
 krea|2026-12-27|https://www.krea.ai/pricing
 canva|2026-12-27|https://www.canva.com/pricing/
