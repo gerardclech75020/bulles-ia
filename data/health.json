@@ -1,16 +1,16 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-28",
  "items": {
   "chatgpt": {
    "state": "ok",
    "title": "ChatGPT: Chat, Work, Create & Code with AI"
   },
   "claude": {
-   "state": "unsure",
-   "title": ""
+   "state": "ok",
+   "title": "Sign in or create an account | Claude.ai"
   },
   "gemini": {
-   "state": "ok",
+   "state": "unsure",
    "title": "‎Google Gemini"
   },
   "copilot": {
@@ -38,8 +38,8 @@
    "title": "Perplexity"
   },
   "poe": {
-   "state": "unsure",
-   "title": ""
+   "state": "ok",
+   "title": "Poe - Fast, Helpful AI Chat"
   },
   "qwen": {
    "state": "ok",
@@ -182,7 +182,7 @@
    "title": "Stability AI"
   },
   "magnific": {
-   "state": "ok",
+   "state": "unsure",
    "title": "Magnific AI (by Freepik) | The AI Creative Platform"
   },
   "canva": {
@@ -190,7 +190,7 @@
    "title": ""
   },
   "adobeexpress": {
-   "state": "ok",
+   "state": "unsure",
    "title": "Free Design, Photo, and Video Tool – The quick and easy app to create on-brand content | Adobe Express"
   },
   "msdesigner": {
@@ -231,7 +231,7 @@
   },
   "photoroom": {
    "state": "ok",
-   "title": "The AI Photo and Video Editor for E‑commerce | Photoroom"
+   "title": "The Full AI Visual Editor for E‑commerce | Photoroom"
   },
   "pixelcut": {
    "state": "ok",
@@ -259,7 +259,7 @@
   },
   "photoai": {
    "state": "ok",
-   "title": "Photo AI: AI photos and videos of you, every top model in one place"
+   "title": "Photo AI: AI Photo & Video Generator Starring You"
   },
   "aragon": {
    "state": "ok",
@@ -306,7 +306,7 @@
    "title": ""
   },
   "ltx": {
-   "state": "ok",
+   "state": "unsure",
    "title": "The Creative Studio for AI Video Production | LTX Studio"
   },
   "viggle": {
@@ -475,7 +475,7 @@
   },
   "async": {
    "state": "ok",
-   "title": "Async | Make videos like you have a team"
+   "title": "Al Video Editor & Generator for Small Businesses | Async"
   },
   "adobepodcast": {
    "state": "ok",
@@ -783,7 +783,7 @@
   },
   "hellohai": {
    "state": "ok",
-   "title": "HelloHai · Parlez une nouvelle langue avec un coach IA"
+   "title": "HelloHai · Speak a new language with an AI coach"
   },
   "gamma": {
    "state": "unsure",
@@ -970,7 +970,7 @@
    "title": "Photomath - The Ultimate Math Help App | Math Explained"
   },
   "gauth": {
-   "state": "ok",
+   "state": "unsure",
    "title": "Gauth - Step-by-Step AI Homework Helper for All School Subjects"
   },
   "duolingo": {
@@ -1175,7 +1175,7 @@
   },
   "rabbit": {
    "state": "ok",
-   "title": "rabbit OS3 | rabbit"
+   "title": "rabbit r1 | introducing r1 rebirth, for rabbit OS3 | rabbit"
   }
  }
 }
